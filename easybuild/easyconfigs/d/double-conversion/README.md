@@ -64,3 +64,5 @@ of the library that SCons generates.
 -   Trivial version bump of the 3.3.1 EasyConfig for 25.03.
 
 -   Switched to the new EasyConfig parameters.
+
+-   Started using `short_description` in 26.03 for better `whatis` information in the module.

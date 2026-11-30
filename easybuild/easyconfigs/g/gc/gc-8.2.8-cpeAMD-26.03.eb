@@ -7,10 +7,8 @@ name =    'gc'
 version = local_gc_version
 
 homepage = 'http://hboehm.info/gc/'
-whatis = [
-    "Description: gc is the Boehm-Demers-Weiser conservative garbage collector, a garbage collecting replacement for C malloc or C++ new",
-    "This module provides static and shared libraries and header files"
-]
+
+short_description = 'gc is the Boehm-Demers-Weiser conservative garbage collector, a garbage collecting replacement for C malloc or C++ new. The module provides static and shared libraries and header files.'
 
 description = """
 The Boehm-Demers-Weiser conservative garbage collector can be used as a garbage

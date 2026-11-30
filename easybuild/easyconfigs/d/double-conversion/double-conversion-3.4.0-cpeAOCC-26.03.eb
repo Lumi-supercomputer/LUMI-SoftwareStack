@@ -7,9 +7,7 @@ version = local_double_conv_version
 
 homepage = 'https://github.com/google/double-conversion'
 
-whatis = [
-    'Description: double-conversion is a library of efficient binary-decimal and decimal-binary conversion routines for IEEE doubles.'
-]
+short_description = 'Double-conversion is a library of efficient binary-decimal and decimal-binary conversion routines for IEEE doubles.'
 
 description = """
 The double-conversion project provides binary-decimal and decimal-binary

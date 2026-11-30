@@ -10,9 +10,7 @@ version = local_DB_version
 
 homepage = 'https://www.oracle.com/technetwork/products/berkeleydb'
 
-whatis = [
-    'Description: Berkeley DB, a family of embedded key-value database libraries'
-]
+short_description = 'Berkeley DB, a family of embedded key-value database libraries'
 
 description = """
 Berkeley DB is a family of embedded key-value database libraries providing

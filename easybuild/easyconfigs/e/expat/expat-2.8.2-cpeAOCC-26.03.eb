@@ -7,10 +7,7 @@ version = local_expat_version
 
 homepage = 'https://libexpat.github.io/'
 
-whatis = [
-    'Description: Stream-oriented XML parser library',
-    'This module contains the tool xmlwf and static and shared libraries',
-]
+short_description = 'Stream-oriented XML parser library. The module contains the tool xmlwf and static and shared libraries.'
 
 description = """
 Expat is an XML parser library written in C. It is a stream-oriented parser in

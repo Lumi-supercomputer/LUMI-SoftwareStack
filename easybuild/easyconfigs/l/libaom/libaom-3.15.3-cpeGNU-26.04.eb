@@ -1,0 +1,51 @@
+easyblock = 'CMakeMake'
+
+local_libaom_version =       '3.15.3'        # https://aomedia.googlesource.com/aom/
+
+name =    'libaom'
+version = local_libaom_version
+
+homepage = 'https://aomedia.googlesource.com/aom/'
+
+short_description = 'Alliance for Open Media AV1 codec.'
+
+description = """
+This module provides the Alliance for Open Media AV1 codec.
+"""
+
+toolchain = {'name': 'cpeGNU', 'version': '26.04'}
+
+sources = [{
+    'filename': SOURCELOWER_TAR_XZ,
+    'git_config': {
+        'url':       'https://aomedia.googlesource.com',
+        'repo_name': 'aom',
+        'tag':       'v%(version)s',
+    }
+}]
+checksums = ['7c810844ea8aaa3e08eb993e58b6069b4968690c7d3a92c1a22aa68a4c0ef17f']
+
+build_deps = [
+    ('buildtools', '%(toolchain_version)s', '', True), # For CMake and Yasm
+]
+
+# Doesn't need MPI, ROCm or BLAS, and module unload never fails so this is safe.
+pre_configure_opts = 'module unload cray-libsci cray-mpich rocm xpmem && '
+pre_build_opts = pre_configure_opts
+
+configure_opts = [
+    '-DBUILD_SHARED_LIBS=OFF', 
+    '-DBUILD_SHARED_LIBS=ON'
+]
+
+sanity_check_paths = {
+    'files': ['bin/aomdec', 'bin/aomenc', 'lib/libaom.a', f'lib/libaom.{SHLIB_EXT}'],
+    'dirs':  [],
+}
+
+sanity_check_cmds = [
+    'aomdec --help',
+    'aomenc --help',
+]
+
+env_mod_category = 'lib'

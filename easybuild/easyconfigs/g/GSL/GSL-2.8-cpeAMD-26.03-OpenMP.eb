@@ -11,9 +11,7 @@ versionsuffix = '-OpenMP'
 
 homepage = 'http://www.gnu.org/software/gsl/'
 
-whatis = [
-    "Description: GSL is the GNU Scientific Library, a numerical library for C and C++ programmers."
-]
+short_description = 'GSL is the GNU Scientific Library, a numerical library for C and C++ programmers.'
 
 description = """
 The GNU Scientific Library (GSL) is a numerical library for C and C++

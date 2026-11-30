@@ -7,9 +7,7 @@ version = local_googletest_version
 
 homepage = 'https://github.com/google/googletest'
 
-whatis = [
-    'Description: GoogleTest is Google’s C++ testing and mocking framework.',
-]
+short_description = 'GoogleTest is Google’s C++ testing and mocking framework.'
 
 description = """
 GoogleTest is Google’s C++ testing and mocking framework.

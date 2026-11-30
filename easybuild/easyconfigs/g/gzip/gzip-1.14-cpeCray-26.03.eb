@@ -7,9 +7,7 @@ version = local_gzip_version
 
 homepage = 'http://www.gnu.org/software/gzip/'
 
-whatis = [
-    "Description: gzip provides the gzip data compression programs",
-]
+short_description = 'gzip provides the gzip data compression programs.'
 
 description = """
 gzip (GNU zip) is a popular data compression program as a replacement for compress

@@ -7,9 +7,7 @@ version =       local_ICU_version
 
 homepage = 'https://icu.unicode.org/'
 
-whatis = [
-    "Description: ICU is a set of C/C++ and Java libraries providing Unicode and globalization support",
-]
+short_description = 'ICU is a set of C/C++ and Java libraries providing Unicode and globalization support.'
 
 description = """
 ICU is a mature, widely used set of C/C++ and Java libraries providing Unicode

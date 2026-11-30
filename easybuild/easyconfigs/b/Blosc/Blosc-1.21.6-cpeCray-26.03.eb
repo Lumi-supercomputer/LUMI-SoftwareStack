@@ -7,9 +7,7 @@ version = local_Blosc_version
 
 homepage = 'https://www.blosc.org/'
 
-whatis = [
-    "Description: Blosc is an extremely fast, multi-threaded, meta-compressor library"
-]
+short_description = 'Blosc is an extremely fast, multi-threaded, meta-compressor library'
 
 description = """
 Blosc is a high performance compressor optimized for binary data. It has been

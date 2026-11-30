@@ -61,3 +61,5 @@ There is a difference in settings:
 
 -   In the 26.03 container, there is now a series of tests that fails with the GNU and AMD
     compiler also, so tests have been disabled there too for now.
+
+-   Started using `short_description` in 26.03 for better `whatis` information in the module.
