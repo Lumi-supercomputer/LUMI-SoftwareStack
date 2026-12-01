@@ -7,9 +7,7 @@ version = local_libopus_version
 
 homepage = 'https://opus-codec.org/'
 
-whatis = [
-    "Description: libopus provides support for Opus, a royalty-free audio codec",
-]
+short_description = 'libopus provides support for Opus, a royalty-free audio codec'
 
 description = """
 Opus is a totally open, royalty-free, highly versatile audio codec. Opus is

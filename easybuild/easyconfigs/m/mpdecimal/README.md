@@ -39,3 +39,5 @@
 
 -   Switched to the new EasyConfig parameters in 25.09.
 
+-   Started using `short_description` in 26.03 for better `whatis` information in the module.
+

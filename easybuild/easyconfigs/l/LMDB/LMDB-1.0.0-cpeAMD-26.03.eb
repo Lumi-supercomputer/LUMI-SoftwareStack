@@ -7,9 +7,7 @@ version = local_LMDB_version
 
 homepage = 'https://symas.com/lmdb/'
 
-whatis = [
-    "Description: LMDB: OpenLDAP's Lightning Memory-Mapped Database (LMDB) library."
-]
+short_description = 'LMDB: OpenLDAP\'s Lightning Memory-Mapped Database (LMDB) library.'
 
 description = """
 LMDB is an extraordinarily fast, memory-efficient database developed

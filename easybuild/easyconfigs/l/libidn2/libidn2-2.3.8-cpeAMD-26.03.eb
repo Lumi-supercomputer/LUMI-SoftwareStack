@@ -8,9 +8,7 @@ version = local_libidn2_version
 
 homepage = 'http://www.gnu.org/software/%(name)s'
 
-whatis = [
-    "Description: libidn2 is the new GNU implementation of the Stringprep, Punycode and IDNA 2003 specifications."
-]
+short_description = 'libidn2 is the new GNU implementation of the Stringprep, Punycode and IDNA 2003 specifications.'
 
 description = """
 Libidn2 is an implementation of the IDNA2008 + TR46 specifications (RFC 5890,

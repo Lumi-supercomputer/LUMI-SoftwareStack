@@ -8,9 +8,7 @@ version = local_libb2_version
 
 homepage = 'https://github.com/BLAKE2/libb2'
 
-whatis = [
-    'Description: libb2 is a C library providing BLAKE2b, BLAKE2s, BLAKE2bp, BLAKE2sp'
-]
+short_description = 'libb2 is a C library providing BLAKE2b, BLAKE2s, BLAKE2bp, BLAKE2sp.'
 
 description = """
 libb2 is a C library providing BLAKE2b, BLAKE2s, BLAKE2bp, BLAKE2sp

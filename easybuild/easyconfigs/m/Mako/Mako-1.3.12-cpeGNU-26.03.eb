@@ -9,7 +9,7 @@ version = local_Mako_version
 
 homepage = 'https://www.makotemplates.org'
 
-whatis = ['Description: Mako is a template library written in Python']
+short_description = 'Mako is a template library written in Python.'
 
 description = """
 Mako is a template library written in Python. It provides a familiar, non-XML

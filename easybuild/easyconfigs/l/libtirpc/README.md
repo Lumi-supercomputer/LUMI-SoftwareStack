@@ -64,3 +64,11 @@
 -   Trivial port of the EasyConfig for 1.3.6 in 25.09.
 
 -   Switched to the new EasyConfig parameters in 25.09.
+
+-   Started using `short_description` in 26.03 for better `whatis` information in the module.
+
+
+### Version 1.3.8 from 26.04 on
+
+-   Trivial port of the EasyConfig for 1.3.7 in 26.03.
+

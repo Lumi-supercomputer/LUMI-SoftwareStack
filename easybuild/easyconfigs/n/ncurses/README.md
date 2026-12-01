@@ -112,3 +112,5 @@
 ### 6.6 from 26.03 on
 
 -   Trivial port of the EasyConfig for 6.5 in 25.09
+
+-   Started using `short_description` for better `whatis` information in the module.

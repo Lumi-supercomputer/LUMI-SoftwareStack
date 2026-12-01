@@ -18,9 +18,7 @@ version = '2.10'
 
 homepage = 'https://www.oberhumer.com/opensource/lzo/'
 
-whatis = [
-    "Description: LZO is a portable lossless data compression library"
-]
+short_description = 'LZO is a portable lossless data compression library.'
 
 description = """
 LZO is a portable lossless data compression library written in ANSI C.

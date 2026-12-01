@@ -9,9 +9,7 @@ version = local_mpdecimal_version
 
 homepage = 'https://www.bytereef.org/mpdecimal/'
 
-whatis = [
-    'Description: mpdecimal is a package for correctly-rounded arbitrary precision decimal floating point arithmetic..',
-]
+short_description = 'mpdecimal is a package for correctly-rounded arbitrary precision decimal floating point arithmetic.'
 
 description = """
 mpdecimal is a package for correctly-rounded arbitrary precision decimal

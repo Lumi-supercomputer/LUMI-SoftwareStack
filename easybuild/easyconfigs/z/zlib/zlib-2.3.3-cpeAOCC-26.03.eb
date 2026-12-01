@@ -9,10 +9,7 @@ version = local_zlib_version
 
 homepage = 'https://github.com/zlib-ng/zlib-ng'
 
-whatis = [
-    'Description: Free lossless data-compression library, not covered by any patents.',
-    'This package provides static and shared libraries compiled with the Intel compilers'
-]
+short_description = 'Free lossless data-compression library, not covered by any patents.'
 
 description = """
 This module actually provides zlib-ng, with both the compatibility and the
@@ -23,6 +20,8 @@ of the LUMI software stack.
 The code is a fork of the original zlib library, with many performance-enhancing
 features and using modern processor features. Many of the enhancements are based
 on code from Intel and Cloudflare.
+
+This package provides static and shared libraries.
 """
 
 toolchain = {'name': 'cpeAOCC', 'version': '26.03'}

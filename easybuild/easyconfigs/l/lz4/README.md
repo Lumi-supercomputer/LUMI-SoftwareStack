@@ -25,3 +25,16 @@
 -   For LUMI/23.12, license information was added to the installation.
 
 -   Switched to the new EasyConfig parameters in 25.09.
+
+
+### Version 1.10.0 from 25.03 on
+
+-   A trivial port of the 1.9.4 EasyConfig for 24.03.
+
+-   Started using `short_description` in 26.03 for better `whatis` information in the module.
+
+
+### Version 1.11.1 from 26.04 on
+
+-   A trivial port of the 1.10.0 EasyConfig for 16.03.
+

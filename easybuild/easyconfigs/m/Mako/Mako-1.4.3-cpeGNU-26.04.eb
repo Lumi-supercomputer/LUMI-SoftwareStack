@@ -1,0 +1,61 @@
+# Created for LUMI by Orian Louant
+
+easyblock = 'PythonBundle'
+
+local_Mako_version =         '1.4.3'         # https://pypi.org/project/Mako/
+
+name =    'Mako'
+version = local_Mako_version
+
+homepage = 'https://www.makotemplates.org'
+
+short_description = 'Mako is a template library written in Python.'
+
+description = """
+Mako is a template library written in Python. It provides a familiar, non-XML
+syntax which compiles into Python modules for maximum performance. Mako's syntax
+and API borrows from the best ideas of many others, including Django and Jinja2
+templates, Cheetah, Myghty, and Genshi. Conceptually, Mako is an embedded
+Python (i.e. Python Server Page) language, which refines the familiar ideas of
+componentized layout and inheritance to produce one of the most straightforward
+and flexible models available, while also maintaining close ties to Python
+calling and scoping semantics.
+"""
+
+doc_urls = ['https://docs.makotemplates.org/']
+software_license_urls = ['https://github.com/sqlalchemy/mako/blob/main/LICENSE']
+
+toolchain = {'name': 'cpeGNU', 'version': '26.04'}
+
+use_pip = True
+sanity_pip_check = False
+
+build_deps = [
+  ('buildtools-python', '%(toolchain_version)s', '-cray-python%(pyshortver)s', True)
+]
+
+deps = [
+    ('cray-python', EXTERNAL_MODULE),
+]
+
+exts_list = [
+    ('MarkupSafe', '3.0.4', {
+        'sources':     ['%(namelower)s-%(version)s.tar.gz'],
+        'source_urls': ['https://pypi.python.org/packages/source/m/markupsafe'],
+        'checksums':   ['2e9ad7dd851bf45fab9f75cbff4cb493fee9979e8d8c7c9c3ee119022518edd6'],
+    }),
+    (name, version, {
+        'sources':     ['%(namelower)s-%(version)s.tar.gz'],
+        'source_urls': ['https://pypi.python.org/packages/source/m/mako'],
+        'checksums':   ['cd6537fe88d5fec315c55c2f8529bc4ce7a9a352ad7db3eeaa6a66e2dd4ec37a'],
+    }),
+]
+
+sanity_check_paths = {
+    'files': ['bin/mako-render'],
+    'dirs':  ['lib/python%(pyshortver)s/site-packages/%(namelower)s'],
+}
+
+sanity_check_cmds = ['mako-render --help']
+
+env_mod_category = 'devel'
