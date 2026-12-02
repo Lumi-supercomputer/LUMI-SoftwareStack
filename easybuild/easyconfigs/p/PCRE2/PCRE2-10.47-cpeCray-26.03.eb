@@ -10,16 +10,15 @@ version = local_PCRE2_version
 
 homepage = 'http://www.pcre.org/'
 
-whatis = [
-    'Description: PCRE2 is a library for Perl-compatible regular expressions, this one with the version 2 API',
-    'This package provides some command line tools and static and shared libraries'
-]
+short_description = 'PCRE2 is a library for Perl-compatible regular expressions, this one with the version 2 API.'
 
 description = """
 The PCRE library is a set of functions that implement regular expression pattern
 matching using the same syntax and semantics as Perl 5. PCRE has its own native
 API, as well as a set of wrapper functions that correspond to the POSIX regular
 expression API. The PCRE library is free, even for building proprietary software.
+
+This module provides some command line tools and static and shared libraries.
 """
 
 doc_urls = [

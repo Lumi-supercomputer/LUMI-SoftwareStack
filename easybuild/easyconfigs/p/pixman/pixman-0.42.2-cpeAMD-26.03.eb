@@ -8,10 +8,7 @@ version = local_pixman_version
 
 homepage = 'http://www.pixman.org/'
 
-whatis = [
-    'Description: A low-level library for pixel manipulation',
-    'The module includes both static and dynamic libraries and supports pkg-config'
-]
+short_description = 'A low-level library for pixel manipulation.'
 
 description = """
 Pixman is a low-level software library for pixel manipulation, providing
@@ -24,6 +21,7 @@ many platforms, including Linux, BSD Derivatives, MacOS X, and Windows.
 Pixman is free and open source software. It is available to be redistributed
 and/or modified under the terms of the MIT license.
 
+The module includes both static and dynamic libraries and supports pkg-config.
 Documentation is inexistent.
 """
 

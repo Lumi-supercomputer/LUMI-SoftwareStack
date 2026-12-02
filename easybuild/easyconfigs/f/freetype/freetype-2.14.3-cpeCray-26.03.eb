@@ -11,10 +11,7 @@ version = local_freetype_version
 
 homepage = 'http://freetype.org'
 
-whatis = [
-    'Description: A freely available software library to render fonts',
-    'This module contains static and shared libraries'
-]
+short_description = 'A freely available software library to render fonts.'
 
 description = """
 FreeType 2 is a software font engine that is designed to be small, efficient,

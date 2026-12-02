@@ -45,4 +45,6 @@
 
 -   But the downloads have changed to `.tar.xz` format.
 
+-   Started using `short_description` for better `whatis` information in the module.
+
     

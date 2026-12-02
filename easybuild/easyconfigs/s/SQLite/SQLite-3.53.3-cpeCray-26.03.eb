@@ -22,9 +22,8 @@ version = local_SQLite_version
 
 homepage = 'http://www.sqlite.org/'
 
-whatis = [
-    'Description: SQLite: SQL Database Engine in a C Library'
-]
+short_description = 'SQLite: SQL Database Engine in a C Library.'
+
 description = """
 SQLite is a C-language library that implements a small, fast, self-contained,
 high-reliability, full-featured, SQL database engine. SQLite is the most used

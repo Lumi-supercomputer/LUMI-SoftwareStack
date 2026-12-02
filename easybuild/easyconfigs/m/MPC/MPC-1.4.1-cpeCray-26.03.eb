@@ -9,9 +9,7 @@ version = local_MPC_version
 
 homepage = 'http://www.multiprecision.org/mpc/'
 
-whatis = [
-    'Description: GNU MPC is a C library for arbitrary precision arithmetic of complex numbers',
-]
+short_description = 'GNU MPC is a C library for arbitrary precision arithmetic of complex numbers.'
 
 description = """
 GNU MPC is a C library for the arithmetic of complex numbers with arbitrarily
