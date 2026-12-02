@@ -15,9 +15,7 @@ version = local_file_version
 
 homepage = 'http://www.darwinsys.com/file/'
 
-whatis = [
-    "Description: file provides the file command, a 'file type guesser",
-]
+short_description = 'File provides the file command, a "file type guesser".'
 
 description = """
 The file command is 'a file type guesser', that is, a command-line tool

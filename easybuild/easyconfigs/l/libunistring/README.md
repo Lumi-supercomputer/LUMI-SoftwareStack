@@ -43,3 +43,10 @@
 ### 1.4.2 from 26.03 on
 
 -   Trivial update of the EasyConfig for 1.4.1 in 26.03.
+
+-   Started using `short_description` for better `whatis` information in the module.
+
+
+### 1.5 from 26.04 on
+
+-   Mostly a trivial port of the 1.4.2 EasyConfig for 26.03.

@@ -8,9 +8,7 @@ version = local_libunwind_version
 
 homepage = 'https://www.nongnu.org/libunwind/'
 
-whatis = [
-    'Description: Efficient C programming interface to determine the call-chain of a program'
-]
+short_description = 'Efficient C programming interface to determine the call-chain of a program.'
 
 description = """
 Libunwind is define a portable and efficient C programming interface (API) to
