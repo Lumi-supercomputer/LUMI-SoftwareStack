@@ -65,3 +65,11 @@ This README was developed starting with snappy 1.1.8 in the CPE 21.06.
 
 -   When double-checking for 26.03, it was found that snappy also looks for the lz4 libraries, so
     these were added as a dependency.
+
+-   Started using `short_description` in 26.03 for better `whatis` information in the module.
+
+
+### Version 1.3.1 for 26.04
+
+-   Mostly a trivial port of the 1.2.2 EasyConfig for 26.03.
+

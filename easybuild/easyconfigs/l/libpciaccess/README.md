@@ -39,3 +39,5 @@
 
 -   It turned out that the program picks up a zlib from the system which was not
     in the dependencies, so that has been corrected.
+
+-   Started using `short_description` for better `whatis` information in the module.

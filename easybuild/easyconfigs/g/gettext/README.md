@@ -59,3 +59,5 @@
 
 -   There is an issue with implicit function declarations though when using 
     clang-based compilers.
+
+-   Started using `short_description` for better `whatis` information in the module.

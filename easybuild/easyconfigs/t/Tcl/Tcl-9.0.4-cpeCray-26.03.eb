@@ -9,9 +9,7 @@ version = local_Tcl_version
 
 homepage = 'http://www.tcl.tk/'
 
-whatis = [
-    'Description: Tcl (Tool Command Language) is a very powerful but easy to learn dynamic programming language'
-]
+short_description = 'Tcl (Tool Command Language) is a very powerful but easy to learn dynamic programming language.'
 
 description = """
 Tcl (Tool Command Language) is a very powerful but easy to learn dynamic

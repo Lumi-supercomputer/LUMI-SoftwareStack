@@ -8,10 +8,8 @@ name =    'libpng'
 version = local_libpng_version
 
 homepage = 'http://www.libpng.org/pub/png/libpng.html'
-whatis = [
-    'Description: libpng is the official PNG reference library',
-    'This module provides some command line tools and static and shared libraries',
-]
+
+short_description = 'libpng is the offical PNG reference library.'
 
 description = """
 libpng is the official PNG reference library. It supports almost all PNG

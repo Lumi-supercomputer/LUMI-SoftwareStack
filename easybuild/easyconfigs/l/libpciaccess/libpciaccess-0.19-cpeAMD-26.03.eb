@@ -13,9 +13,7 @@ version = local_libpciaccess_version
 
 homepage = 'https://cgit.freedesktop.org/xorg/lib/libpciaccess/'
 
-whatis = [
-    'Description: Generic PCI access library.'
-]
+short_description = 'Generic PCI access library.'
 
 description = """
 Generic PCI access library.

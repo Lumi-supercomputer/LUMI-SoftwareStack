@@ -10,10 +10,7 @@ version = local_libxml2_version
 
 homepage = 'http://xmlsoft.org/'
 
-whatis = [
-    'The XML C parcer and toolkit of Gnome, but usable outside of the Gnome platform also',
-    'This module provides command line tools and static and shared libraries',
-]
+short_description = 'The XML C parcer and toolkit of Gnome, but usable outside of the Gnome platform also.'
 
 description = """
 Libxml2 is the XML C parser and toolkit developed for the Gnome project (but

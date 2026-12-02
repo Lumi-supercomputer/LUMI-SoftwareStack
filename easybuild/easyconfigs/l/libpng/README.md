@@ -50,3 +50,10 @@
 ### Version 1.6.58 from 26.03 on
 
 -   Trivial update of the EasyConfig for 1.6.54 in 25.09.
+
+-   Started using `short_description` for better `whatis` information in the module.
+
+
+### Version 1.6.59 from 26.04 on
+
+-   Trivial update of the EasyConfig for 1.6.58 in 26.03.

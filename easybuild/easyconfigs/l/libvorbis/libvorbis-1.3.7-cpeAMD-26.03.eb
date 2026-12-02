@@ -8,9 +8,7 @@ version = local_libvorbis_version
 
 homepage = 'https://xiph.org/vorbis/'
 
-whatis = [
-    "Description: Library to work with the vorbis audio codec",
-]
+short_description = 'Library to work with the vorbis audio codec.'
 
 description = """
 Ogg Vorbis is a fully open, non-proprietary, patent-and-royalty-free,
