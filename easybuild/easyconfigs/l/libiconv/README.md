@@ -34,3 +34,5 @@
 ### 1.19 from 26.03 on
 
 -   Trivial port of the EasyConfig for 1.18 in 25.09.
+
+-   Started using `short_description` for better `whatis` information in the module.

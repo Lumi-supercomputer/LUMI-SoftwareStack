@@ -9,10 +9,7 @@ version = local_XZ_version
 
 homepage = 'http://tukaani.org/xz/'
 
-whatis = [
-    'Description: XZ data compression libraries and utilities',
-    'This module provides the XZ command line utilities and static and shared libraries',
-]
+short_description = 'XZ data compression libraries and utilities.'
 
 description = """
 XZ Utils is free general-purpose data compression software with a high

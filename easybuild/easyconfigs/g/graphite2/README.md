@@ -31,3 +31,5 @@
 -   Trivial version bump of the EasyConfig for 25.09.
 
 -   Added freetype as an explicit dependency as it was picking this from the system.
+
+-   Started using `short_description` for better `whatis` information in the module.

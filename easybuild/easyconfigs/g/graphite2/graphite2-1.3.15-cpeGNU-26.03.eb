@@ -9,7 +9,7 @@ version = local_graphite2_version
 
 homepage = 'https://graphite.sil.org/'
 
-whatis = ['Description: Graphite is a system to create smart fonts']
+short_description = 'Graphite is a system to create smart fonts.'
 
 description = """
 Graphite is a system that can be used to create "smart fonts" capable of
