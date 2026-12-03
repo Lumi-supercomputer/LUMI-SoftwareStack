@@ -14,9 +14,7 @@ version = local_util_version
 
 homepage = 'https://www.kernel.org/pub/linux/utils/util-linux'
 
-whatis = [
-   'Description: A number of libraries and linux utilities used by Glib'
-]
+short_description = 'A number of libraries and linux utilities used by Glib.'
 
 description = """
 A set of Linux utilities and libraries used by Glib. Many of the commands

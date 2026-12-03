@@ -15,9 +15,7 @@ version = local_Boost_version
 
 homepage = 'http://www.boost.org/'
 
-whatis = [
-    'Description: Boost provides free peer-reviewed portable C++ source libraries.'
-]
+short_description = 'Boost provides free peer-reviewed portable C++ source libraries.'
 
 description = """
 Boost provides free peer-reviewed portable C++ source libraries.

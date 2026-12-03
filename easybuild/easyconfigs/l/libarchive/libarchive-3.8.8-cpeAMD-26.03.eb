@@ -16,9 +16,7 @@ version = local_libarchive_version
 
 homepage = 'https://www.libarchive.org/'
 
-whatis = [
-    "Description: libarchive is a multi-format archive and compression library."
-]
+short_description = 'libarchive is a multi-format archive and compression library.'
 
 description = """
 libarchive is a multi-format archive and compression library..

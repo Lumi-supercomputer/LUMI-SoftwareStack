@@ -78,3 +78,5 @@
 ### Version 2.42.2 from LUMI/26.03 on.
 
 -   Trivial port of the EasyConfig for 2.41.3 in 25.09.
+
+-   Started using `short_description` for better `whatis` information in the module.

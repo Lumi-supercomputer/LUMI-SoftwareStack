@@ -12,9 +12,7 @@ version = local_libzip_version
 
 homepage = 'https://libzip.org/'
 
-whatis = [
-    'Description: libzip is a C library for reading, creating, and modifying zip archives.'
-]
+short_description = 'libzip is a C library for reading, creating, and modifying zip archives.'
 
 description = """
 libzip is a C library for reading, creating, and modifying zip archives.

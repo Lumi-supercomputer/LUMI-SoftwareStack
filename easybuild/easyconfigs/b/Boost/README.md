@@ -119,9 +119,13 @@ HPE-Cray has a sample build script for Boost in their
 -   Trivial port of the EasyConfig for 1.83 in 24.03/24.11.
 
 
-### Version 1.90.0 for 25.09
+### Version 1.90.0 for 25.09, 26.03 and 26.04
 
 -   Trivial port of the EasyConfig for 1.88.0 in 25.03.
 
 -   Switched to the new EasyConfig parameters in 25.09.
 
+-   Started using `short_description` in 26.03 for better `whatis` information in the module.
+
+-   For 26.04 we stuck to Boost 1.90 even though 1.92 was out, but that version did not compile
+    properly with the Cray compilers.
