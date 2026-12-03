@@ -83,3 +83,11 @@ in EasyBuild.
 
 -   libpostproc is no longer available (confirmed by the EasyConfig in the EasyBuilders
     repository).
+
+-   Started using `short_description` for better `whatis` information in the module.
+
+
+### Version 9.1 for 26.03
+
+-   The EasyConfig is a direct port of the 8.1.1 EasyConfig for 26.03, but with some
+    extra packages added to it that we had in the software stack anyway.

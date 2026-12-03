@@ -11,9 +11,7 @@ version = local_Tk_version
 
 homepage = 'http://www.tcl.tk/'
 
-whatis = [
-    'Description: Tk is a graphical user interface toolkit'
-]
+short_description = 'Tk is a graphical user interface toolkit.'
 
 description = """
 Tk is a graphical user interface toolkit that takes developing desktop
