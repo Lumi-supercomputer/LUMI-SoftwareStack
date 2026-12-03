@@ -102,7 +102,7 @@ sanity_check_cmds = [
 ] + [
     f'pkg-config --modversion harfbuzz%s | grep -q {local_HarfBuzz_version}' % x for x in local_HarfBuzz_pc
 ] + [
-    'pkg-config --libs harfbuzz%s | egrep -q "\-L%s/lib.* -lharfbuzz%s"' % (x, '%(installdir)s', x) for x in local_HarfBuzz_pc
+    'pkg-config --libs harfbuzz%s | egrep -q "\\-L%s/lib.* -lharfbuzz%s"' % (x, '%(installdir)s', x) for x in local_HarfBuzz_pc
 ]
 
 env_mod_extra_paths = {
