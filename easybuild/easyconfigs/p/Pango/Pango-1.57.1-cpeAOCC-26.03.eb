@@ -18,10 +18,7 @@ version = local_Pango_version
 
 homepage = 'http://www.pango.org/'
 
-whatis = [
-    'Description: Text layout and rendering library',
-    'This module provides a command line utility and static and shared libraries'
-]
+short_description = 'Text layout and rendering library.'
 
 description = """
 Pango is a library for laying out and rendering of text, with an emphasis on

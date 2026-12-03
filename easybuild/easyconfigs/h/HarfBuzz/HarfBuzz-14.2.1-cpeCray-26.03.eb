@@ -19,10 +19,7 @@ version = local_HarfBuzz_version
 
 homepage = 'http://www.freedesktop.org/wiki/Software/HarfBuzz'
 
-whatis = [
-    'Description: HarfBuzz is an OpenType text shaping engine',
-    'This module provides the command line tools and static and shared libraries'
-]
+short_description = 'HarfBuzz is an OpenType text shaping engine.'
 
 description = """
 HarfBuzz is an OpenType text shaping engine.

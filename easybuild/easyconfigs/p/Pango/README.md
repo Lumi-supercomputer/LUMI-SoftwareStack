@@ -59,9 +59,17 @@
 -   Switched to the new EasyConfig parameters in 25.09.
 
 
-### Version 1.571 for 26.03
+### Version 1.57.1 for 26.03
 
--   Trivial version update of the EasyConfig for 1.57.0 in 25.09.]
+-   Trivial version update of the EasyConfig for 1.57.0 in 25.09.
 
 -   cpeAMD version explicitly deleted as we lack a working GLib for cpeAMD.
+
+-   Started using `short_description` for better `whatis` information in the module.
+
+
+### Version 1.58.2 for 26.04
+
+-   Trivial version update of the EasyConfig for 1.57.1 in 26.03.
+
 

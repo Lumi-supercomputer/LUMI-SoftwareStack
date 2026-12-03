@@ -27,10 +27,7 @@ version = local_gnuplot_version
 
 homepage = 'http://gnuplot.sourceforge.net/'
 
-whatis = [
-    'Description: Gnuplot is a portable command-line driven graphing utility',
-    'This version of GNUplot does not use Qt5 graphics'
-]
+short_description = 'GNUplot is a portable command-line driven graphing utility.'
 
 description = """
 Gnuplot is a portable command-line driven graphing utility available for many

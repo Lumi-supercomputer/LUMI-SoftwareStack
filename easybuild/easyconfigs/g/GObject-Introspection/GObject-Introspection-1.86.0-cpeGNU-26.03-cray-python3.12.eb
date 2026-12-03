@@ -19,10 +19,7 @@ version_suffix = '-cray-python%s' % local_craypython_maj_min
 
 homepage = 'https://gi.readthedocs.io/en/latest/'
 
-whatis = [
-    'Description: GNOME middleware layer between C libraries and language bindings',
-    'This module provides the command line utilities and static and shared libraries',
-]
+short_description = 'GNOME middleware layer between C libraries and language bindings.'
 
 description = """
 GObject introspection is a middleware layer between C libraries (using GObject)
