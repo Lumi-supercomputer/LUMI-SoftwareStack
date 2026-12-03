@@ -109,3 +109,5 @@ for the CrayEnv software stack.
 -   Direct port of the EasyConfig for 1.2a, but decided to make the version of hpcat explicit in the suffix.
 
 -   Switched to the new EasyConfig parameters in 25.09.
+
+-   Started using `short_description` for better `whatis` information in the module.

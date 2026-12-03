@@ -73,3 +73,5 @@ The 4.0.3 release is from 2013.
     and/or CMake recipes.
 
 -   Switched to the new EasyConfig parameters in 25.09.
+
+-   Started using `short_description` for better `whatis` information in the module.

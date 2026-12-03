@@ -11,9 +11,7 @@ version_suffix = f'-hpcat-{local_hpcat_version}'
 
 homepage = 'https://www.lumi-supercomputer.eu'
 
-whatis = [
-    'Description: Various programs to experiment with starting processes and core affinity and analyse executables.',
-]
+short_description = 'Various programs to experiment with starting processes and core affinity and analyse executables.'
 
 description = """
 The LUMI-CPEtools module provides various programs to experiment with starting
