@@ -38,3 +38,5 @@ In the pre-installed stack since 26.03, before that it was a user-installable mo
     We also discovered that some packages use the include files in the form `geotifff/geotiff.h`
     rather than `geotiff.h`, which we solved by creating additional symbolic links in 
     `post_install_cmds`.
+
+-   Started using `short_description` in 26.03 for better `whatis` information in the module.

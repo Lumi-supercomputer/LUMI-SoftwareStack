@@ -14,9 +14,7 @@ version = local_libgeotiff_version
 
 homepage = 'https://directory.fsf.org/wiki/Libgeotiff'
 
-whatis = [
-    'Description: libgeotiff is a library for reading and writing coordinate system information from/to GeoTIFF files'    
-]
+short_description = 'Libgeotiff is a library for reading and writing coordinate system information from/to GeoTIFF files'
 
 description = """
 'libgeotiff' is a library (normally built on top of libtiff) for reading and 
