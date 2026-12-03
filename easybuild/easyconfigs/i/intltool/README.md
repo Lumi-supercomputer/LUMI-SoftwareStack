@@ -33,3 +33,5 @@ of certain X11 libraries.
 -   From LUMI/23.12 on, license information is included in the installation.
 
 -   Switched to the new EasyConfig parameters in 25.09.
+
+-   Started using `short_description` for better `whatis` information in the module.

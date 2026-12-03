@@ -11,9 +11,7 @@ version = local_LittleCMS_version
 
 homepage = 'https://www.littlecms.com/'
 
-whatis = [
-    'Description: LittleCMS or lcms2 is a small-footprint color management engine'    
-]
+short_description = 'LittleCMS or lcms2 is a small-footprint color management engine.'
 
 description = """
 Little CMS intends to be an OPEN SOURCE small-footprint color management engine,

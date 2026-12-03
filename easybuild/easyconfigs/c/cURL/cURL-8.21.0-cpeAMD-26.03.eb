@@ -15,11 +15,7 @@ version = local_cURL_version
 
 homepage = 'http://curl.haxx.se/'
 
-whatis = [
-    'Description: Command line tool and library for transferring data with URLs.',
-    'This module contains the command line tool and static and shared libraries.',
-    'Keywords: DICT, FILE, FTP, FTPS, Gopher, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, POP3, POP3S, RTMP, RTSP, SCP, SFTP, SMTP, SMTPS, Telnet, TFTP',
-]
+short_description = 'Command line tool and library for transferring data with URLs.'
 
 description = """
 libcurl is a free and easy-to-use client-side URL transfer library, supporting
