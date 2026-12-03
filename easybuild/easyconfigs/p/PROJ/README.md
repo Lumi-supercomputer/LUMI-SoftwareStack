@@ -80,3 +80,11 @@
 -   Switched to https to download the sources tarball.
 
 -   Switched to the new EasyConfig parameters in 25.09.
+
+
+### Version 8.8.1 from 26.03 on
+
+-   Trivial port of the EasyConfig for 9.7.0 in 26.03.
+
+-   Started using `short_description` for better `whatis` information in the module.
+
