@@ -72,7 +72,7 @@ TODO: Problems on eiger likely because the configure process fails to find the p
 
 -   Started from the EasyConfig for 1.17.4 in LUMI/24.03.
   
--   However, we now have to switch to a MesonNinja build proces which has completely 
+-   However, we now have to switch to a MesonNinja build process which has completely 
     different configuration options.
 
  
@@ -95,5 +95,12 @@ TODO: Problems on eiger likely because the configure process fails to find the p
 
 -   Switched to the new EasyConfig parameters in 25.09.
 
--   26.03: cpeAMD version explicitly deleted from the repository as the GLib dependency does
-    not build.
+
+### Version 1.18.6 for 26.03 and 26.04
+
+-   Trivial version bump of the 1.18.4 EasyConfig.
+
+-   cpeAMD version explicitly deleted from the repository as the GLib dependency does
+    not build with the ROCm(tm) compilers.
+
+-   Started using `short_description` for better `whatis` information in the module.

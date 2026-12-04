@@ -58,16 +58,10 @@
 -   Switched to the new EasyConfig parameters in 25.09.
 
 
-### Version 3.53.3 for LUMI/26.03
+### Version 3.54.1 for LUMI/26.03
 
 -   Trivial version bump of the 3.51.1 EasyConfig for 25.09.
 
 -   Needed to explicitly enable the `rtree` extension for GDAL.
 
 -   Started using `short_description` for better `whatis` information in the module.
-
-
-### Version 3.54.1 for LUMI/26.04
-
--   The EasyConfig is a trivial port of the one for 3.53.3 in 26.03.
-

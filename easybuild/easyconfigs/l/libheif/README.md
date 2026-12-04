@@ -25,7 +25,7 @@
 -   [libheif in the EasyBuilders repository](https://github.com/easybuilders/easybuild-easyconfigs/tree/develop/easybuild/easyconfigs/l/libheif)
 
 
-### Version 1.23.1
+### Version 1.23.7
 
 -   Started from the configuration in the EasyBuilders repository, adapted to LUMI, but omitted the
     `Gdk-Pixbuf` dependency as that brings in too much junk.

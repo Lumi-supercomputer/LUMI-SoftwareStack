@@ -37,14 +37,8 @@
 -   Switched to the new EasyConfig parameters in 25.09.
 
 
-### Version 0.22.0 from LUMI/26.03 on
+### Version 0.23.3 from LUMI/26.03 on
 
 -   Trivial port of the EasyConfig for version 0.21.5 for LUMI/25.09.
 
 -   Started using `short_description` for better `whatis` information in the module.
-
-
-### Version 0.23.3 from LUMI/26.04 on
-
--   Trivial port of the EasyConfig for version 0.22.0 for LUMI/26.03.
-

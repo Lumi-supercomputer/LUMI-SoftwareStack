@@ -2,10 +2,10 @@
 # Adapted by Kurt Lust (kurt.lust@uantwerpen.be) for the LUMI consortium.
 easyblock = 'MesonNinja'
 
-local_cairo_version =        '1.18.4'        # https://www.cairographics.org/
-local_GLib_version =         '2.89.1'        # https://ftp.gnome.org/pub/GNOME/sources/glib/ Not the one from 2025a, but with newer versions we had trouble with GObject-Introspection
-local_ICU_version =          '78.3'          # http://site.icu-project.org/home
-local_freetype_version =     '2.14.3'        # https://download.savannah.gnu.org/releases/freetype/ (Not yet in EB 2025a when checking)
+local_cairo_version =        '1.18.6'        # https://www.cairographics.org/
+local_GLib_version =         '2.91.0'        # https://ftp.gnome.org/pub/GNOME/sources/glib/ Not the one from 2025a, but with newer versions we had trouble with GObject-Introspection
+local_ICU_version =          '79.1'          # http://site.icu-project.org/home
+local_freetype_version =     '2.15.0'        # https://download.savannah.gnu.org/releases/freetype/ (Not yet in EB 2025a when checking)
 local_GObject_version =      '1.86.0'        # https://github.com/GNOME/gobject-introspection/releases
 
 local_craypython_version =   '3.12.12'

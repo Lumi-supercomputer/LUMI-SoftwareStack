@@ -1,6 +1,6 @@
 easyblock = 'ConfigureMake'
 
-local_XZ_version =           '5.8.3'         # https://tukaani.org/xz/
+local_XZ_version =           '5.8.4'         # https://tukaani.org/xz/
 local_libunwind_version  =   '1.8.3'         # http://download.savannah.nongnu.org/releases/libunwind/
 
 name =    'libunwind'

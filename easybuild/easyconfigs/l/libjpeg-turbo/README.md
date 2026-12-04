@@ -84,7 +84,7 @@
 -   Switched to the new EasyConfig parameters.
 
 
-### Version 3.2.0 for 26.03
+### Version 3.2.1 for 26.03 and 26.04
 
 -   Almost trivial port of the 3.1.3 EasyConfig for 25.09.
  
@@ -92,8 +92,3 @@
     now also fail with the GNU compilers.
 
 -   Started using `short_description` for better `whatis` information in the module.
-
-
-### Version 3.2.1 for 26.04
-
--   Trivial port of the 3.2.0 EasyConfig for 26.03.

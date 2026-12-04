@@ -3,12 +3,12 @@
 easyblock = 'EB_BoostCPE'
 
 local_bzip2_version =        '1.0.8'         # http://www.bzip.org/downloads.html
-local_ICU_version =          '78.3'          # http://site.icu-project.org/home
+local_ICU_version =          '79.1'          # http://site.icu-project.org/home
 #local_libunwind_version  =   '1.8.3'         # http://download.savannah.nongnu.org/releases/libunwind/
 local_zlib_version =         '2.3.3'         # https://github.com/zlib-ng/zlib-ng/releases
-local_zstd_version =         '1.5.7'         # https://github.com/facebook/zstd/releases
+local_zstd_version =         '1.6.0'         # https://github.com/facebook/zstd/releases
 
-local_Boost_version =        '1.90.0'        # https://www.boost.org/
+local_Boost_version =        '1.90.0'        # https://www.boost.org/ - 1.92 gives issues with cpeCray.
 
 name =    'Boost'
 version = local_Boost_version

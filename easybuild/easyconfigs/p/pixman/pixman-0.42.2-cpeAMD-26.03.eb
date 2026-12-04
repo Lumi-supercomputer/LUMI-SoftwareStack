@@ -1,6 +1,6 @@
 easyblock = 'ConfigureMake'
 
-local_libpng_version =       '1.6.58'        # http://www.libpng.org/pub/png/libpng.html (Not yet in EB 2025a when checking)
+local_libpng_version =       '1.6.59'        # http://www.libpng.org/pub/png/libpng.html (Not yet in EB 2025a when checking)
 local_pixman_version =       '0.42.2'        # https://www.cairographics.org/releases/ - Stuck to this release as Meson in newer versions has issues in cpeAMD.
 
 name =    'pixman'

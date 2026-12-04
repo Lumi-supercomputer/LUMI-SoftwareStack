@@ -3,7 +3,7 @@ easyblock = 'ConfigureMake'
 
 local_ncurses_version =      '6.6'           # https://ftp.gnu.org/pub/gnu/ncurses/
 local_gettext_version =      '1.0'           # https://ftp.gnu.org/pub/gnu/gettext/
-local_libxml2_version =      '2.15.3'        # http://xmlsoft.org/sources/
+local_libxml2_version =      '2.15.4'        # http://xmlsoft.org/sources/
 
 name =    'gettext'
 version = local_gettext_version

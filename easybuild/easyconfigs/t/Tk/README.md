@@ -50,17 +50,12 @@
 -   Library names have also changed, requiring changes to the sanity checks.
 
 
-### Version 9.0.4 for 26.03
+### Version 9.1.0 for 26.03
 
--   The EasyConfig is a trivial port of the 9.0.3 one for 25.09.
-
--   Started using `short_description` for better `whatis` information in the module.
-
-
-### Version 9.1.0 for 26.04
-
--   The EasyConfig is an almost trivial port of the 9.0.4 one for 25.09.
+-   The EasyConfig is an almost trivial port of the 9.0.3 one for 25.09.
 
 -   Had to add `--disable-bidi` to `configopts` as that requires HarfBuzz and we did
     not want to move Tk further down the build chain, especially as HarfBuzz is already
     a problem package that we fail to compile with cpeAMD.
+
+-   Started using `short_description` for better `whatis` information in the module.

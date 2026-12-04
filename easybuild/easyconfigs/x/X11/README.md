@@ -115,14 +115,8 @@ This is a bundle of X11 tools provided by EasyBuild.
 -   Switched to the new EasyConfig parameters in 25.09.
 
 
-### Bundle for 26.03
+### Bundle for 26.03 and 26.04
 
 -   Starting from the EasyBuilders bundle for GCC 15.2.
 
 -   Started using `short_description` for better `whatis` information in the module.
-
-
-### Bundle for 26.04
-
--   Same base packages as in 26.03, but we did an update of our own additions.
-

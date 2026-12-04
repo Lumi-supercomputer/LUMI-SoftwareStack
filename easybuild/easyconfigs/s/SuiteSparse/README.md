@@ -24,3 +24,7 @@
     build with CMake.
 
 -   Switched to the new EasyConfig parameters in 25.09.
+
+-   Removed in 26.03 as there are much newer versions now and we have no 
+    packages anymore depending upon it. It may return in some PETSc configurations,
+    but then it would be better to use a newer version.

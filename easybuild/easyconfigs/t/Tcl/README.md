@@ -46,14 +46,14 @@
     else.
 
 
-### Version 9.0.4 for LUMI/26.03
+### Version 9.1.0 for LUMI/26.03 and LUMI/26.04
 
 -   Porting the EasyConfig was a little problematic:
 
     -   We needed to implement the changes used in the EasyBuilders version for 9.0.3 to use an 
         internal zlib library as somehow the build process tried to use the header files from
         both the internal one and the external one, which did cause conflicts as these are 
-        different versions.
+        different versions (as we switched to a new generation zlib).
 
     -   Moreover, halfway the build process, a second step tries to use the `tclsh` command built
         in the first step, but cannot find it. To get that to work, two steps were needed:
@@ -65,9 +65,3 @@
             that `tclsh` command also finds its shared library.
 
 -   Started using `short_description` for better `whatis` information in the module.
-
-
-### Version 9.1.0 for LUMI/26.04
-
--   Mostly a straightforward port of the 9.0.4 EasyConfig for 26.03.
-

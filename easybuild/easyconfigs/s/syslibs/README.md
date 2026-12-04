@@ -131,13 +131,11 @@ use.
 -   Also switched to the new set of EasyConfig parameters to prepare for EasyBuild 6.
 
 
-### 26.03
+### 26.03 and 26.04
 
--   Trivial update of 25.09 with just some version updates.
-
-
-### 26.04
-
--   Trivial update of 26.03 with some version bumps, but we switched to the use of `short_description`
+-   Trivial update of 25.09 with some version bumps, but we switched to the use of `short_description`
     and adding a `whatis` line with the `Contains:` in `env_mod_lua_footer` to have an as consistent
     display of the `whatis` information in the software stack as possible. 
+
+-   The 26.03 and 26.04 versions are identical, so both in CrayEnv does not make a lot of sense but we
+    still do for users who think they should use 26.03 when using CPE 26.03.

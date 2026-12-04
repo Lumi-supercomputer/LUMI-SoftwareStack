@@ -27,17 +27,11 @@
 -   Direct port of the 1.13.0 EasyConfig for LUMI/23.12.
 
 
-### Version 1.17.0 for CPE 25.03
+### Version 1.18.0 for CPE 25.03
 
 -   Direct port of the 1.14.0 EasyConfig for 24.03/24.11.
 
 -   Switched to the new EasyConfig parameters in 25.09.
 
 -   Started using `short_description` in 26.04 for better `whatis` information in the module.
-
-
-### Version 1.18.0 for CPE 26.04
-
--   Direct port of the 1.17.0 EasyConfig for 26.03.
-
 

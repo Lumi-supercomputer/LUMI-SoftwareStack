@@ -75,7 +75,7 @@
 -   Switched to the new EasyConfig parameters in 25.09.
 
 
-### Version 2.42.2 from LUMI/26.03 on.
+### Version 2.42.4 from LUMI/26.03 on.
 
 -   Trivial port of the EasyConfig for 2.41.3 in 25.09.
 

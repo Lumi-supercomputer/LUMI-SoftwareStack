@@ -43,13 +43,8 @@
 -   Switched to the new EasyConfig parameters in 25.09.
 
 
-### Version 3.5.2 for 26.03
+### Version 3.8.2 for 26.03
 
 -   Trivial version bump of the 3.4.5 EasyConfig for 25.09
 
 -   Started using `short_description` for better `whatis` information in the module.
-
-
-### Version 3.8.2 for 26.04
-
--   Trivial version bump of the 3.5.2 EasyConfig for 26.03.

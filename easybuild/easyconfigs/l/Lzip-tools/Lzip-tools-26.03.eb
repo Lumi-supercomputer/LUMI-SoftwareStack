@@ -3,7 +3,7 @@
 #DOC First install `lzip-bootstrap-1.25.eb`: `eb lzip-bootstrap-1.25.eb`, then load
 #DOC that module: `module load lzip-bootstrap/1.25`, and then install this EasyConfig:
 #DOC `eb lzip-tools-24.03.eb`. 
-easybuild_version = '5.0.0'
+easybuild_version = '5.4.2'
 easyblock = 'Bundle'
 
 local_LUMI_version =         '26.03'
@@ -16,15 +16,12 @@ local_lunzip_version =      '1.16'   # https://download.savannah.gnu.org/release
 local_plzip_version =       '1.13'   # https://download.savannah.gnu.org/releases/lzip/plzip/
 local_lzlib_version =       '1.16'   # https://download.savannah.gnu.org/releases/lzip/lzlib/
 local_lziprecover_version = '1.26'   # https://download.savannah.gnu.org/releases/lzip/lziprecover/
-local_tarlz_version =       '0.28.1' # https://download.savannah.gnu.org/releases/lzip/tarlz/
+local_tarlz_version =       '0.33'   # https://download.savannah.gnu.org/releases/lzip/tarlz/
 local_Zutils_version =      '1.16'   # https://download.savannah.gnu.org/releases/zutils/
 
 homepage = 'https://www.nongnu.org/lzip/'
 
-whatis = [
-    'Description: A number of lzip-related tools, compiled with the SYSTEM toolchain',
-    'Contains: lzip, lziprecover, plzip, tarlz, Zutils'
-]
+short_description = 'A number of lzip-related tools, compiled with the SYSTEM toolchain'
 
 description = f""""
 This module provides lzip and a number of related tools:
@@ -149,7 +146,7 @@ components = [
                               'source_urls': ['https://download.savannah.gnu.org/releases/lzip/tarlz'],
                               #'extract_cmd': 'lzip -cd %s | tar -xf -',
                           }],
-        'checksums':      ['ab3c92b7f7f10c9539bc7be691fba648af21d4c89e55d81ec66d761f8dd8b5a9'],
+        'checksums':      ['5df763a8ae2c2bcb94a87294630db2fe3ca827aeb21354d6f2215ed1dcca7970'],
         'start_dir':      '%(namelower)s-%(version)s',
         'configure_opts': 'CXXFLAGS="-march=znver1 -O2 -Wall -W" ' +
                           'CPPFLAGS="-I%(installdir)s/include" ' +
@@ -197,6 +194,8 @@ sanity_check_paths = {
 env_mod_lua_footer = f"""
 extensions( "lzip/{local_lzip_version}, lunzip/{local_lunzip_version}, lziprecover/{local_lziprecover_version}, " ..
             "plzip/{local_plzip_version}, tarlz/{local_tarlz_version}, Zutils/{local_Zutils_version}" )
+whatis( "Contains: lzip/{local_lzip_version}, lunzip/{local_lunzip_version}, lziprecover/{local_lziprecover_version}, " ..
+        "plzip/{local_plzip_version}, tarlz/{local_tarlz_version}, Zutils/{local_Zutils_version}" )
 """
 
 env_mod_category = 'tools'

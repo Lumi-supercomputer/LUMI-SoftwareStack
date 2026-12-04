@@ -100,14 +100,8 @@
 -   Switched to the new EasyConfig parameters.
 
 
-### Version 7.0.12 for LUMI/26.03
+### Version 7.0.18 for LUMI/26.03
 
 -   Trivial version update from the 7.0.10 EasyConfig for LUMI/25.09.
 
 -   Started using `short_description` for better `whatis` information in the module.
-
-
-### Version 7.0.18 for LUMI/26.04
-
--   Trivial version update of the 7.0.12 EasyConfig for LUMI/26.03.
-
