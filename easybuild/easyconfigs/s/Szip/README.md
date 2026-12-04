@@ -26,3 +26,6 @@ replacement. Szip disappeared from the LUMI software stack in 26.04.
     sources are still found.
 
 -   Switched to the new EasyConfig parameters in 25.09.
+
+-   Removed in 26.03 as [libaec](../../l/libaec/index.md) proved to be a perfect replacement
+    in all use cases we have.

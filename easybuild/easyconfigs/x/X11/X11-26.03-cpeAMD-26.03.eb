@@ -1,13 +1,13 @@
 easyblock = 'Bundle'
 
 local_bzip2_version =        '1.0.8'         # http://www.bzip.org/downloads.html
-local_fontconfig_version =   '2.18.1'        # https://www.freedesktop.org/software/fontconfig/release/ - Fallback to 2.17.1 if needed
-local_freetype_version =     '2.14.3'        # https://download.savannah.gnu.org/releases/freetype/ (Not yet in EB 2025a when checking)
+local_fontconfig_version =   '2.18.1'        # https://www.freedesktop.org/software/fontconfig/release/ - Newer versions did not build.
+local_freetype_version =     '2.15.0'        # https://download.savannah.gnu.org/releases/freetype/ (Not yet in EB 2025a when checking)
 local_intltool_version =     '0.51.0'        # https://launchpad.net/intltool/+download
 local_libpciaccess_version = '0.19'          # https://cgit.freedesktop.org/xorg/lib/libpciaccess/
 local_xorg_macros_version =  '1.20.2'        # https://cgit.freedesktop.org/xorg/util/macros
 local_zlib_version =         '2.3.3'         # https://github.com/zlib-ng/zlib-ng/releases
-local_PCRE2_version =        '10.47'         # https://github.com/PCRE2Project/pcre2/releases  # Not yet in EB 2025a when checked for installation
+local_PCRE2_version =        '10.49'         # https://github.com/PCRE2Project/pcre2/releases  # Not yet in EB 2025a when checked for installation
 
 local_craypython_version =   '3.12.12'
 
@@ -274,17 +274,17 @@ components = [ # List taken from the GCCcore 15.2.0 (2026a) common toolchain wit
     ('libXaw3d', '1.6.6', {  # 2024-03-02, https://www.x.org/releases/individual/lib/
         'checksums': ['0cdb8f51c390b0f9f5bec74454e53b15b6b815bc280f6b7c969400c9ef595803'],
     }),
-    ('libdrm', '2.4.125', { # 2025-06-08 http://dri.freedesktop.org/libdrm/, used by Qt5
+    ('libdrm', '2.4.134', { # 2026-05-29 http://dri.freedesktop.org/libdrm/, used by Qt5
         'easyblock':     'MesonNinja',
         'sources':       [SOURCELOWER_TAR_XZ],
         'source_urls':   ['http://dri.freedesktop.org/libdrm/'],
-        'checksums':     ['d4bae92797a50f81a93524762e0410a49cd84cfa0f997795bc0172ac8fb1d96a'],
+        'checksums':     ['ac5e74d157830eb8bee44c6a6bf3ad49774ef0dd2a72bdad74a8f20308b52a95'],
     }),
-    ('DBus', '1.16.2', {# 2025-02-27 http://dbus.freedesktop.org/releases/dbus
+    ('DBus', '1.16.4', {# 2026-11-12 http://dbus.freedesktop.org/releases/dbus
         'easyblock':   'MesonNinja',
         'sources':     [SOURCELOWER_TAR_XZ],
         'source_urls': ['http://dbus.freedesktop.org/releases/dbus'],
-        'checksums':   ['0ba2a1a4b16afe7bceb2c07e9ce99a8c2c3508e5dec290dbb643384bd6beb7e2'],
+        'checksums':   ['d08b05526c2cb7966a5fb79210d6112b1aca3d135f315c1b302e14b4b0297dac'],
         'start_dir':   '%(namelower)s-%(version)s',
         'configure_opts':  ' '.join([
                            '-Dsystemd=disabled',

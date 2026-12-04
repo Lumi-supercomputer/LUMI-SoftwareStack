@@ -179,18 +179,13 @@ Not included at the moment:
 -   Also switched to the new set of EasyConfig parameters to prepare for EasyBuild 6.
 
 
-### 26.03
+### 26.03 and 26.04
+
+-   Identical but two modules so that we can keep referring to it with `%(toolchain_version)s`.
 
 -   Mostly trivial package updates from the 25.09 version. We did not upgrade `doxygen` as the new
     1.17.0 version did not compile. The configure process had added a compiler flag that is not valid
-    for the old gcc version on LUMI.
-
-
-### 26.04
-
--   Mostly trivial package updates from the 26.03 version. We did not upgrade `doxygen` as the new
-    1.17.0 version did not compile and we didn't try any newer one either. The configure process 
-    in 1.17.0 had added a compiler flag that is not valid for the old gcc version on LUMI and
+    for the old gcc version on LUMI and
     changing configure scripts with patches is highly nontrivial as they tend to change a lot 
     when generated with a different version of autotools.
 

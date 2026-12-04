@@ -20,10 +20,12 @@
 
 -   Extended to build both static and shared libraries and with extra sanity checks.
 
--   Started using `short_description` in 26.03 for better `whatis` information in the module.
+-   Switched to EB6-compatible parameters in 25.09.
 
 
-### Version 1.12.1 from 26.04 on
+### Version 1.12.1 from 26.03 on
 
 -   Trivial port of the EasyConfig for 1.11.4 in 26.03.
+
+-   Started using `short_description` for better `whatis` information in the module.
 

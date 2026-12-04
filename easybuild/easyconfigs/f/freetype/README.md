@@ -70,16 +70,10 @@
 -   Switched to the new EasyConfig parameters in 25.09.
 
 
-### Version 2.14.3 from LUMI/26.03 on
+### Version 2.15.0 from LUMI/26.03 on
 
 -   Trivial port of the EasyConfig for 2.14.1 for LUMI/25.09.
 
 -   Switched to the more compact `.tar.xz` source files.
 
 -   Started using `short_description` for better `whatis` information in the module.
-
-
-### Version 2.15.0 from LUMI/26.04 on
-
--   Trivial port of the EasyConfig for 2.15.0 for LUMI/26.03.
-

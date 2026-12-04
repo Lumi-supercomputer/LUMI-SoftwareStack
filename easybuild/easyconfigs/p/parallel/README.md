@@ -73,13 +73,8 @@
 -   Updated the EasyConfig parameter names to the new ones for EasyBuild 6.
 
 
-### Version 20260622 using the system perl for 26.03
-
--   Trivial version bump of the EasyConfig for 20260122
-
-
 ### Version 20261122 using the system perl for 26.04
 
--   Trivial version bump of the EasyConfig for 20260622
+-   Trivial version bump of the EasyConfig for 20260122
 
 -   Switched to `short_description`.

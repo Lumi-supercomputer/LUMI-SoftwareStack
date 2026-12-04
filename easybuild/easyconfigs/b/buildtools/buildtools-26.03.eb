@@ -14,7 +14,7 @@
 # for which some packages may want to use toolchain-specific versions. These
 # packages should then just assure that module is loaded after buildtools.
 #
-easybuild_version = '5.3.1'
+easybuild_version = '5.4.2'
 easyblock = 'Bundle'
 
 import os as local_os
@@ -30,32 +30,28 @@ local_system_pyshortver = '3.6'
 local_makeinfo_version =         '7.3'         # texinfo    20260601 - Check on https://gnu.askapache.com/texinfo/
 local_Autoconf_version =         '2.73'        # Autoconf   20260320 - Check on https://ftp.gnu.org/gnu/autoconf/
 local_Autoconf_archive_version = '2024.10.16'  # Autoconf-Archive 20241016 - check on https://ftp.gnu.org/gnu/autoconf-archive/
-local_Automake_version =         '1.18.1'      # Automake   20250626 - Check on https://ftp.gnu.org/gnu/automake/
-local_CMake_version =            '4.3.3'       # CMake      20260423 - Check on https://cmake.org/download/
+local_Automake_version =         '1.20'        # Automake   20261107 - Check on https://ftp.gnu.org/gnu/automake/
+local_CMake_version =            '4.5.1'       # CMake      20261118 - Check on https://cmake.org/download/
 local_Ninja_version =            '1.13.1'      # Ninja      20250710 - Check on https://ninja-build.org/
 local_Doxygen_version =          '1.15.0'      # Doxygen    20240109 - Check on https://www.doxygen.nl/download.html (1.17.0 failed to compile)
 local_help2man_version =         '1.49.3'      # help2man   20221215 - Check on https://ftp.gnu.org/gnu/help2man/
-local_libtool_version =          '2.5.4'       # libtool    20241112 - Check on https://ftp.gnu.org/gnu/libtool/
+local_libtool_version =          '2.6.2'       # libtool    20260716 - Check on https://ftp.gnu.org/gnu/libtool/
 local_M4_version =               '1.4.21'      # M4         20260206 - Check on https://ftp.gnu.org/gnu/m4/
 local_make_version =             '4.4.1'       # Make       20230206 - Check on https://ftp.gnu.org/gnu/make/
-local_NASM_version =             '3.01'        # NASM       20251011 - Check on https://www.nasm.us/
+local_NASM_version =             '3.02'        # NASM       20260629 - Check on https://www.nasm.us/
 local_Yasm_version =             '1.3.0'       # Yasm       20140810 - Check on https://yasm.tortall.net/Download.html (not yet in EB 2025a when checking)
 local_gperf_version =            '3.3'         # gperf      20250420 - Check on https://ftp.gnu.org/gnu/gperf/ (not yet in EB 2025a when checking)
 local_sed_version =              '4.10'        # sed        20260421 - Check on https://ftp.gnu.org/gnu/sed/
 local_patchelf_version =         '0.17.2'      # patchelf   20230110 - Check on https://github.com/NixOS/patchelf/releases - 0.18.0 did not compile with the system compilers
 local_Bison_version =            '3.8.2'       # Bison      20210925 - Check on https://ftp.gnu.org/gnu/bison/
-local_flex_version =             '2.6.4'       # flex       20170506 - Check on https://github.com/westes/flex/releases
+local_flex_version =             '2.7.8'       # flex       20261124 - Check on https://github.com/westes/flex/releases
 local_byacc_version =            '20260126'    # byacc      20260126 - Check on https://invisible-mirror.net/archives/byacc/
 local_re2c_version =             '3.0'         # re2c       20210127 - Check on https://github.com/skvadrik/re2c/releases - 3.1 requires Python 3.7 or newer.
-local_xxd_version =              '9.2.0663'    # vim        20260617 - Check on https://github.com/vim/vim/tags (not yet in EB 2025a when checking)
+local_xxd_version =              '9.2.1398'    # vim        20261128 - Check on https://github.com/vim/vim/tags (not yet in EB 2025a when checking)
 
 homepage = 'http://www.gnu.org'
 
-whatis = [
-    "Description: A bundle of often used build tools, GNU and others. "
-    "Contains: autoconf, Autoconf_archive, Automake, makeinfo, libtool, M4, make, sed, Bison, flex, Berkeley Yacc (byacc), " +
-    "CMake, Ninja, NASM, Yasm, patchelf, gperf, re2c, help2man, Doxygen and xxd"
-]
+short_description = 'A bundle of often used build tools, GNU and others.'
 
 description = """
 This bundle collects a number of standard tools that are often needed when
@@ -182,7 +178,7 @@ components = [
     ('libtool', local_libtool_version, { # Uses M4
         'sources':        [SOURCELOWER_TAR_XZ],
         'source_urls':    [GNU_SOURCE],
-        'checksums':      ['f81f5860666b0bc7d84baddefa60d1cb9fa6fceb2398cc3baca6afaa60266675'],
+        'checksums':      ['2ef1067c16c97db930fd740cc9bc3d3ba9a583804ae5ac42cc3e8719e49e191e'],
         'start_dir':      '%(namelower)s-%(version)s',
         'configure_opts': '--enable-static --disable-shared --libdir=%(installdir)s/lib'
         }),
@@ -208,7 +204,7 @@ components = [
     ('Automake', local_Automake_version, {
         'sources':     [SOURCELOWER_TAR_XZ],
         'source_urls': [GNU_SOURCE],
-        'checksums':   ['168aa363278351b89af56684448f525a5bce5079d0b6842bd910fdd3f1646887'],
+        'checksums':   ['f6f34dad4cbe395715762b0710f7c511e39bd5cf777e6b95818ccbecf7714248'],
         'start_dir':   '%(namelower)s-%(version)s'
         }),
     ('help2man', local_help2man_version, {
@@ -232,7 +228,7 @@ components = [
     ('flex', local_flex_version, {
         'sources':            [SOURCELOWER_TAR_GZ],
         'source_urls':        ['https://github.com/westes/flex/releases/download/v' + local_flex_version + '/'],
-        'checksums':          ['e87aae032bf07c26f85ac0ed3250998c37621d95f8bd748b31f15b33c45ee995'],
+        'checksums':          ['88d80ba91c8f89251cdbef92b4cac598e87ee782a9467eff47715aeac92d6d86'],
         'start_dir':          '%(namelower)s-%(version)s',
         'pre_configure_opts': 'export CPPFLAGS="$CPPFLAGS -D_GNU_SOURCE" && ',
         'configure_opts':     '--enable-static --disable-shared --libdir=%(installdir)s/lib'
@@ -248,8 +244,8 @@ components = [
         'source_urls':    ['https://cmake.org/files/v%(version_major_minor)s'],
         'patches':        ['CMake-%(version)s_Cray_Fortran_Submodules.patch'],
         'checksums':      [
-                              'cba4bb7a44edf2877bb6f059932896383babe435b3a8c3b5df48b4aa41c9bb85', # cmake-4.3.3.tar.gz
-                              'a2d821cdb45335c8d326c04655ff71bc9c7ad14e6a34a13fbaa19a895f7f7622', # CMake-4.3.3_Cray_Fortran_Submodules.patch
+                              'a79bf33cbe05686fdf79c2bbbcfe5e8e62ad16d3d540fa737cbedfeed41fb69e', # cmake-4.5.1.tar.gz
+                              'a2d821cdb45335c8d326c04655ff71bc9c7ad14e6a34a13fbaa19a895f7f7622', # CMake-4.5.1_Cray_Fortran_Submodules.patch
                           ],
         'start_dir':      '%(namelower)s-%(version)s',
         'configure_opts': '-- -DCMAKE_USE_OPENSSL=1'
@@ -276,7 +272,7 @@ components = [
         'sources':     [SOURCELOWER_TAR_XZ],
         'source_urls': ['http://www.nasm.us/pub/nasm/releasebuilds/%(version)s',
                         'https://web.archive.org/web/20250403005636/https://www.nasm.us/pub/nasm/releasebuilds/%(version)s/'],
-        'checksums':   ['b7324cbe86e767b65f26f467ed8b12ad80e124e3ccb89076855c98e43a9eddd4'],
+        'checksums':   ['87336eba53b4acfe917424ab5d500d2b0054d9f5148d35c2273ccf2cfb712f0d'],
         'start_dir':   '%(namelower)s-%(version)s'
         }),
     ('Yasm', local_Yasm_version, {
@@ -316,7 +312,7 @@ components = [
                              'filename'          : 'xxd-%(version)s.tar.gz',
                              'source_urls'       : ['https://github.com/vim/vim/archive/refs/tags'],
                          } ],
-        'checksums':     ['7eb2a5ed3423d1f56b1eeb8731f24346e461736f709043338cec8ddd06f0a404'],
+        'checksums':     ['ec0eba49dd4b1c223a4bb69023195782d97dd1c777155279730c640534ff0231'],
         'start_dir':     'vim-%(version)s/src/xxd',
         'files_to_copy': [ (['xxd'], 'bin') ],
         }),
@@ -508,33 +504,18 @@ env_mod_extra_vars = {
 }
 
 env_mod_category = 'devel'
-env_mod_lua_footer = """
-extensions( "Autoconf/%(autoconf)s, Autoconf-archive/%(autoconfarchive)s, Automake/%(automake)s, " ..
-            "makeinfo/%(makeinfo)s, libtool/%(libtool)s, M4/%(m4)s, make/%(make)s, sec/%(sed)s, Bison/%(bison)s, flex/%(flex)s, " ..
-            "byacc/%(byacc)s, CMake/%(cmake)s, Ninja/%(ninja)s, " ..
-            "NASM/%(nasm)s, Yasm/%(yasm)s, patchelf/%(patchelf)s, " ..
-            "re2c/%(re2c)s, gperf/%(gperf)s, help2man/%(help2man)s, Doxygen/%(doxygen)s, xxd/%(xxd)s"
+
+env_mod_lua_footer = f"""
+extensions( "Autoconf/{local_Autoconf_version}, Autoconf-archive/{local_Autoconf_archive_version}, Automake/{local_Automake_version}, " ..
+            "makeinfo/{local_makeinfo_version}, libtool/{local_libtool_version}, M4/{local_M4_version}, make/{local_make_version}, sec/{local_sed_version}, Bison/{local_Bison_version}, flex/{local_flex_version}, " ..
+            "byacc/{local_byacc_version}, CMake/{local_CMake_version}, Ninja/{local_Ninja_version}, " ..
+            "NASM/{local_NASM_version}, Yasm/{local_Yasm_version}, patchelf/{local_patchelf_version}, " ..
+            "re2c/{local_re2c_version}, gperf/{local_gperf_version}, help2man/{local_help2man_version}, Doxygen/{local_Doxygen_version}, xxd/{local_xxd_version}"
           )
-"""  % {
-    'autoconf'        : local_Autoconf_version,
-    'autoconfarchive' : local_Autoconf_archive_version,
-    'automake'        : local_Automake_version,
-    'makeinfo'        : local_makeinfo_version,
-    'libtool'         : local_libtool_version,
-    'm4'              : local_M4_version,
-    'make'            : local_make_version,
-    'sed'             : local_sed_version,
-    'bison'           : local_Bison_version,
-    'flex'            : local_flex_version,
-    'byacc'           : local_byacc_version,
-    'cmake'           : local_CMake_version,
-    'ninja'           : local_Ninja_version,
-    'nasm'            : local_NASM_version,
-    'yasm'            : local_Yasm_version,
-    'patchelf'        : local_patchelf_version,
-    're2c'            : local_re2c_version,
-    'gperf'           : local_gperf_version,
-    'help2man'        : local_help2man_version,
-    'doxygen'         : local_Doxygen_version,
-    'xxd'             : local_xxd_version,
-}
+whatis( "Contains: Autoconf/{local_Autoconf_version}, Autoconf-archive/{local_Autoconf_archive_version}, Automake/{local_Automake_version}, " ..
+        "makeinfo/{local_makeinfo_version}, libtool/{local_libtool_version}, M4/{local_M4_version}, make/{local_make_version}, sec/{local_sed_version}, Bison/{local_Bison_version}, flex/{local_flex_version}, " ..
+        "byacc/{local_byacc_version}, CMake/{local_CMake_version}, Ninja/{local_Ninja_version}, " ..
+        "NASM/{local_NASM_version}, Yasm/{local_Yasm_version}, patchelf/{local_patchelf_version}, " ..
+        "re2c/{local_re2c_version}, gperf/{local_gperf_version}, help2man/{local_help2man_version}, Doxygen/{local_Doxygen_version}, xxd/{local_xxd_version}"
+      )
+"""

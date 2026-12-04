@@ -38,12 +38,12 @@
 -   Straightforward port from the 1.14.2 EasyConfig.
 
 
-### Subversion 1.14.5 for SYSTEM in 24.11, 25.03, 25.09, 26.03
+### Subversion 1.14.5 for SYSTEM in 24.11, 25.03, 25.09
 
 -   Straightforward port from the 1.14.3 EasyConfig.
 
 
-### Subversion 1.15.0 for SYSTEM in 26.04
+### Subversion 1.15.0 for SYSTEM in 26.03 and 26.04
 
 -   Straightforward port from the 1.14.5 EasyConfig.
 

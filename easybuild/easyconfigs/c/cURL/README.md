@@ -65,15 +65,10 @@
 -   Switched to the new EasyConfig parameters in 25.09.
 
 
-### Version 8.21.0 for 26.03
+### Version 8.23.0 for 26.03 and 26.04
 
 -   Trivial port of the EasyConfig for 8.17.0 in 25.09.
 
 -   Added zstd as an explicit dependency as it was picking the one from the system.
 
 -   Started using `short_description` for better `whatis` information in the module.
-
-
-### Version 8.23.0 for 26.04
-
--   Trivial port of the EasyConfig for 8.21.0 in 26.03.

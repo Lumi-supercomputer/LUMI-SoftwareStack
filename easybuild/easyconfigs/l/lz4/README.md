@@ -31,10 +31,12 @@
 
 -   A trivial port of the 1.9.4 EasyConfig for 24.03.
 
--   Started using `short_description` in 26.03 for better `whatis` information in the module.
+-   Switched to EB6-compatible parameters in 25.09.
 
 
-### Version 1.11.1 from 26.04 on
+### Version 1.11.1 from 26.03 on
 
--   A trivial port of the 1.10.0 EasyConfig for 16.03.
+-   A trivial port of the 1.10.0 EasyConfig for 25.09.
+
+-   Started using `short_description` for better `whatis` information in the module.
 

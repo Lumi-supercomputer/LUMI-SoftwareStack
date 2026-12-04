@@ -168,13 +168,11 @@ The current content is
 -   Adding the `lstopo` command with ROCm support to the module.
 
 
-### 26.03
+### 26.03 and 26.04
 
--   Trivial version updates startiong from 25.09-2.
-
-
-### 26.04
-
--   Very minor update of 26.03, but we switched to the use of `short_description`
+-   Trivial version updates startiong from 25.09-2, but we switched to the use of `short_description`
     and adding a `whatis` line with the `Contains:` in `env_mod_lua_footer` to have an as consistent
     display of the `whatis` information in the software stack as possible.
+
+-   Same packages for 26.03 and 26.04 which does not make a whole lot of sense in CrayEnv, but we 
+    still put both there.

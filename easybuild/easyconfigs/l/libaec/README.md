@@ -39,7 +39,7 @@ use of Szip wherever possible and from 26.03 onwards we are fully making the swi
 -   Switched to the new EasyConfig parameters in 25.09.
 
 
-### Version 1.1.7 for 26.03
+### Version 1.1.8 for 26.03
 
 -   Almost trivial port of the EasyConfig for 1.1.4 in 25.09.
 
@@ -54,10 +54,3 @@ use of Szip wherever possible and from 26.03 onwards we are fully making the swi
     of the unpacked sources has changed and as one of the files is no longer there.
 
 -   Started using `short_description` for better `whatis` information in the module.
-
-
-### Version 1.1.8 for 26.04
-
--   Trivial port of the EasyConfig for 1.1.7 in 26.03.
-
-

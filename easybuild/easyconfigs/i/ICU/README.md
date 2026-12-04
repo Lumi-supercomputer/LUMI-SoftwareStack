@@ -70,11 +70,11 @@ Build problem with cpeGNU when using the 12.2.0 compilers:
 
 -   Trivial port of the 76.1 EasyConfig for 25.03, but switched to the new EasyConfig parameters.
 
--   Started using `short_description` in 26.04 for better `whatis` information in the module.
 
-
-### 79.1 from LUMI/26.04 on
+### 79.1 from LUMI/26.03 on
 
 -   Trivial port of the 78.1 EasyConfig for 28.03.
+
+-   Started using `short_description` for better `whatis` information in the module.
 
 

@@ -59,16 +59,10 @@
 -   Switched to the new EasyConfig parameters in 25.09.
 
 
-### Version 3.8.8 for 26.03
+### Version 3.8.11 for 26.03
 
 -   Trivial version bump of the 3.8.4 EasyConfig for 25.09.
 
 -   Switched to the usually more compact `.tar.xz` download format.
 
 -   Started using `short_description` for better `whatis` information in the module.
-
-
-### Version 3.8.11 for 26.04
-
--   Trivial version bump of the 3.8.8 EasyConfig for 26.03.
-
