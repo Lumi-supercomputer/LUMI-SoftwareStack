@@ -9,3 +9,5 @@
     a file in `/etc/ld.so.conf.d` and then regenerate the loader cache.
 
 -   Checksum libcerf can have issues so we disabled that one.
+
+-   FFmpeg does not yet compile with cpeAMD in the updated software stack.
