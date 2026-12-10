@@ -95,7 +95,7 @@ easyconfigs:
   - libgd-2.3.3-cpeAMD-26.03.eb
   - X11-26.03-cpeAMD-26.03.eb
 ## Block 10
-  - FFmpeg-9.1-cpeAMD-26.03.eb
+  #- FFmpeg-9.1-cpeAMD-26.03.eb   # Currently fails, may need some work
   - libheif-1.23.7-cpeAMD-26.03.eb
   - Tk-9.1.0-cpeAMD-26.03.eb
 ## Block 11
