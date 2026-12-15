@@ -192,3 +192,5 @@ Not included at the moment:
 -   We switched to the use of `short_description`
     and adding a `whatis` line with the `Contains:` in `env_mod_lua_footer` to have an as consistent
     display of the `whatis` information in the software stack as possible. 
+
+-   CMake is now downloaded from GitHub.

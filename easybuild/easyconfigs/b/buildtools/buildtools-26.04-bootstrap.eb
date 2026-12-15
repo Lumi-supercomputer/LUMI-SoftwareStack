@@ -206,8 +206,9 @@ components = [
         'start_dir':   '%(namelower)s-%(version)s'
         }),
     ('CMake', local_CMake_version, {
+        # https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1.tar.gz
         'sources':        [SOURCELOWER_TAR_GZ],
-        'source_urls':    ['https://cmake.org/files/v%(version_major_minor)s'],
+        'source_urls':    ['https://github.com/Kitware/CMake/releases/download/v%(version)s'],
         'patches':        ['CMake-%(version)s_Cray_Fortran_Submodules.patch'],
         'checksums':      [
                               'a79bf33cbe05686fdf79c2bbbcfe5e8e62ad16d3d540fa737cbedfeed41fb69e', # cmake-4.5.1.tar.gz
