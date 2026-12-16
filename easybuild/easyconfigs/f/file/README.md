@@ -54,3 +54,5 @@
 ### Version 5.48 from 26.03 on
 
 -   Trivial version bump of the EasyConfig for 5.46 in 25.09.
+
+-   Started using `short_description` for better `whatis` information in the module.

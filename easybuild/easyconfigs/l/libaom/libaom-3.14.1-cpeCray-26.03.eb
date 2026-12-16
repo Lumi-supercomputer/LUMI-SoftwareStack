@@ -7,9 +7,7 @@ version = local_libaom_version
 
 homepage = 'https://aomedia.googlesource.com/aom/'
 
-whatis = [
-    'Description: Alliance for Open Media AV1 codec'
-]
+short_description = 'Alliance for Open Media AV1 codec.'
 
 description = """
 This module provides the Alliance for Open Media AV1 codec.

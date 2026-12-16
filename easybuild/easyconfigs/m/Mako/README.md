@@ -34,3 +34,10 @@
 ### Version 1.3.12 for 26.03
 
 -   Almost trivial port of the EasyConfig for 1.3.10 in 25.09.
+
+-   Started using `short_description` for better `whatis` information in the module.
+
+
+### Version 1.4.3 for 26.04
+
+-   Almost trivial port of the EasyConfig for 1.3.12 in 26.03.

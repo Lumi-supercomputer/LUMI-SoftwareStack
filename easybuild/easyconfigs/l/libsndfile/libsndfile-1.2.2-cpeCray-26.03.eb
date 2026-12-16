@@ -13,9 +13,7 @@ version = local_libsndfile_version
 
 homepage = 'http://www.mega-nerd.com/libsndfile/'
 
-whatis = [
-    "Description: Library and tools encapsulating various audio codecs",
-]
+short_description = 'Library and tools encapsulating various audio codecs.'
 
 description = """
 Libsndfile is a C library for reading and writing files containing sampled sound

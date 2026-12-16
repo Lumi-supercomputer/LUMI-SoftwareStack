@@ -7,10 +7,7 @@ version = local_libcerf_version
 
 homepage = 'https://jugit.fz-juelich.de/mlz/libcerf'
 
-whatis = [
-    'Description: Implements the complex error functions, along with the Dawson, Faddeeva and Voigt functions',
-    'This module provides shared libraries'
-]
+short_description = 'Implements the complex error functions, along with the Dawson, Faddeeva and Voigt functions.'
 
 description = """
 libcerf is a self-contained numeric library that provides an efficient and

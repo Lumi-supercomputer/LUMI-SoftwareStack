@@ -13,9 +13,7 @@ version = local_libwebp_version
 
 homepage = 'https://developers.google.com/speed/webp/'
 
-whatis = [
-    "Description: libwebp is a library to encode and decode images in WebP format"
-]
+short_description = 'libwebp is a library to encode and decode images in WebP format.'
 
 description = """
 WebP is a modern image format that provides superior lossless and lossy

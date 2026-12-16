@@ -59,3 +59,10 @@ target.
 
 -   Trivial port of the 0.9.31 EasyConfig for 25.09.
 
+-   Started using `short_description` for better `whatis` information in the module.
+
+
+### Version 1.0.2 from 26.04 on
+
+-   Trivial port of the 1.0.0 EasyConfig for 26.03.
+

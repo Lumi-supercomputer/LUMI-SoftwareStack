@@ -40,3 +40,5 @@
 -   Trivial port of the 2.3.7 EasyConfig for 25.03.
 
 -   Switched to the new EasyConfig parameters.
+
+-   Started using `short_description` in 26.03 for better `whatis` information in the module.

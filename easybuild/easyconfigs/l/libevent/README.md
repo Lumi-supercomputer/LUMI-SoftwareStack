@@ -29,3 +29,5 @@
 ### Version 2.1.13 from 26.03 on
 
 -   Trivial version bump of the EasyConfig for 2.1.12 in 25.09.
+
+-   Started using `short_description` for better `whatis` information in the module.

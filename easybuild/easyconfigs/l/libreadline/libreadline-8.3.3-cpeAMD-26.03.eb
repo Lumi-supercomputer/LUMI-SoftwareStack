@@ -14,10 +14,7 @@ local_libreadline_mmJ = ''.join( local_libreadline_version.split('.')[:2] )
 
 homepage = 'https://tiswww.case.edu/php/chet/readline/rltop.html'
 
-whatis = [
-    'Description: GNU readline library for command line editing',
-    'This module provides static and shared libraries'
-]
+short_description = 'GNU readline library for command line editing.'
 
 description = """
 The GNU Readline library provides a set of functions for use by applications

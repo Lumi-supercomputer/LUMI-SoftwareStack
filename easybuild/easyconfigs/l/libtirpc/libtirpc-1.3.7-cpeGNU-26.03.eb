@@ -8,9 +8,7 @@ version = local_libtirpc_version
 
 homepage = 'https://sourceforge.net/projects/libtirpc/'
 
-whatis = [
-    'Description: Libtirpc is a port of Suns Transport-Independent RPC library to Linux.'
-]
+short_description = 'Libtirpc is a port of Suns Transport-Independent RPC library to Linux.'
 
 description = """
 Libtirpc is a port of Suns Transport-Independent RPC library to Linux. It's

@@ -9,10 +9,7 @@ version =       local_libunistring_version
 
 homepage = 'http://www.gnu.org/software/libunistring/'
 
-whatis = [
-    'Description: This library provides functions for manipulating Unicode strings and for manipulating C strings according to the Unicode standard.',
-    'This module provides static and shared libraries.',
-]
+short_description = 'This library provides functions for manipulating Unicode strings and for manipulating C strings according to the Unicode standard.'
 
 description = """
 Text files are nowadays usually encoded in Unicode, and may consist of very

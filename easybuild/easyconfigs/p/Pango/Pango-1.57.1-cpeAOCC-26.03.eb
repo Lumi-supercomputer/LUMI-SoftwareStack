@@ -18,10 +18,7 @@ version = local_Pango_version
 
 homepage = 'http://www.pango.org/'
 
-whatis = [
-    'Description: Text layout and rendering library',
-    'This module provides a command line utility and static and shared libraries'
-]
+short_description = 'Text layout and rendering library.'
 
 description = """
 Pango is a library for laying out and rendering of text, with an emphasis on
@@ -100,7 +97,7 @@ sanity_check_cmds = [
 ] + [
     f'pkg-config --modversion pango%s | grep -q {local_Pango_version}' % x for x in local_pango_pc
 ] + [
-    'pkg-config --libs pango%s | egrep -q "\-L%s/lib.*-lpango-1.0"' % (x, '%(installdir)s') for x in local_pango_pc # Not every pc file corresponds to a library with the same name burt all use -lpango-1.0.
+    'pkg-config --libs pango%s | egrep -q "\\-L%s/lib.*-lpango-1.0"' % (x, '%(installdir)s') for x in local_pango_pc # Not every pc file corresponds to a library with the same name burt all use -lpango-1.0.
 ]
 
 env_mod_extra_paths = {

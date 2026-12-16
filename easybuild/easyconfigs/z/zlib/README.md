@@ -58,3 +58,5 @@
 -   The EasyConfig is developed out of the regular zlib ones, and is a LUST development. 
     We decided to stick to CMake rather than the configure version used in the regular
     EasyBuilders EasyConfigs.
+
+-   Started using `short_description` for better `whatis` information in the module.

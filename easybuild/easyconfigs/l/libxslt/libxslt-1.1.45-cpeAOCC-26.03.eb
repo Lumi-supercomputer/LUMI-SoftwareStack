@@ -12,10 +12,7 @@ version = local_libxslt_version
 
 homepage = 'http://xmlsoft.org/xslt'
 
-whatis = [
-   'Description: XSLT C library for the Gnome project',
-   'This module provides the command line tool and static and shared libraries',
-]
+short_description = 'XSLT C library for the Gnome project.'
 
 description = """
 Libxslt is the XSLT C library developed for the GNOME project (but usable

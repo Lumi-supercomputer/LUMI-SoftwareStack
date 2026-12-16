@@ -7,17 +7,14 @@ version = local_x265_version
 
 homepage = 'http://x265.org/'
 
-whatis = [
-    "Description: x265 is a free library and application for H.265 AVC encoding, made by the VideoLAN organization",
-    "This module provides both the command line tool and static and shared libraries"
-]
+short_description = 'x265 is a free library and application for H.265 AVC encoding, made by the VideoLAN organization.'
 
 description = """
 x265 is a free software library and application for encoding video streams into
 the H.265 AVC compression format, and is released under the terms of the
 GNU GPL. It is developed by the VideoLAN organization.
 
-This module provides the encodign tool x265 and static and shared libraries.
+This module provides the encoding tool x265 and static and shared libraries.
 """
 
 examples = """

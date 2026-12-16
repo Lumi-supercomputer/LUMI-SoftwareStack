@@ -10,9 +10,8 @@ version = local_libpsl_version
 
 homepage = 'https://rockdaboot.github.io/libpsl'
 
-whatis = [
-    'Description: PSL is a C library to handle the Public Suffix List'
-]
+short_description = 'PSL is a C library to handle the Public Suffix List'
+
 description = """"
 PSL is a C library to handle the Public Suffix List
 

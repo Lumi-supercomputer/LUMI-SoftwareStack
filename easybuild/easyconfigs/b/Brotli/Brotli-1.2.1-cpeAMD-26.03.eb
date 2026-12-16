@@ -8,9 +8,7 @@ version = local_Brotli_version
 
 homepage = 'https://github.com/google/brotli'
 
-whatis = [
-    "Description: brotli is a lossless compression technique used by browsers and web servers and better than zlib"
-]
+short_description = 'Brotli is a lossless compression technique used by browsers and web servers and better than zlib'
 
 description = """
 Brotli is a generic-purpose lossless compression algorithm that compresses data

@@ -8,10 +8,7 @@ version = local_MPFR_version
 
 homepage = 'http://www.mpfr.org'
 
-whatis = [
-    'Description: The MPFR library is a C library for multiple-precision floating-point computations with correct rounding.',
-    'This module provides both static and shared libraries',
-]
+short_description = 'The MPFR library is a C library for multiple-precision floating-point computations with correct rounding.'
 
 description = """
 The MPFR library is a C library for multiple-precision floating-point

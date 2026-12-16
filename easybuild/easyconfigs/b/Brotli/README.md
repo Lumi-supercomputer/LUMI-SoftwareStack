@@ -39,3 +39,5 @@
     was still in experimental status, it got adapted.
 
 -   Trivial version change of the 1.2.0 EasyConfig for 25.09.
+
+-   Started using `short_description` for better `whatis` information in the module.

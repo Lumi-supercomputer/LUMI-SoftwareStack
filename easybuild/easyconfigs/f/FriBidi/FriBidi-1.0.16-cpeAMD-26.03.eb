@@ -9,10 +9,7 @@ version = local_fribidi_version
 
 homepage = 'https://github.com/fribidi/fribidi'
 
-whatis = [
-    "Description: FriBidi: The Free Implementation of the Unicode Bidirectional Algorithm",
-    "The module provides the fribidi binary and shared libraries",
-]
+short_description = 'FriBidi: The Free Implementation of the Unicode Bidirectional Algorithm. The module provides the fribidi binary and shared libraries.'
 
 description = """
 GNU FriBidi is the Free Implementation of the Unicode Bidirectional Algorithm.

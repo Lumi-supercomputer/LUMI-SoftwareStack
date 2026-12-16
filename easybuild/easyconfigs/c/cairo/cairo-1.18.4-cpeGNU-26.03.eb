@@ -21,10 +21,7 @@ version = local_cairo_version
 
 homepage = 'https://www.cairographics.org/'
 
-whatis = [
-    'Description: 2D graphics library with support for multiple output devices',
-    'This module includes command line tools for debugging Cairo applications and static and shared libraries',
-]
+short_description = '2D graphics library with support for multiple output devices.'
 
 description = """
 Cairo is a 2D graphics library with support for multiple output devices.

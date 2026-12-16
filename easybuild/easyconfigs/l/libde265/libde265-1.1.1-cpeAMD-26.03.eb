@@ -9,9 +9,7 @@ version = local_libde265_version
 
 homepage = 'https://github.com/strukturag/libde265'
 
-whatis = [
-    'Description: libde265 is an open source implementation of the h.265 video codec'
-]
+short_description = 'libde265 is an open source implementation of the h.265 video codec.'
 
 description = """
 Libde265 is an open source implementation of the h.265 video codec. It is 

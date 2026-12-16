@@ -34,3 +34,5 @@
 -   The EasyConfig is an almost trivial port of the 25.09 one.
 
 -   `gif2rgb` is removed in giflib 6, so the sanity test needed changes.
+
+-   Started using `short_description` for better `whatis` information in the module.

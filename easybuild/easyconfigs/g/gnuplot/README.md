@@ -67,3 +67,9 @@
 
 -   cpeAMD version explicitly removed as the GLib dependency does not yet build.
 
+-   Started using `short_description` for better `whatis` information in the module.
+
+
+### Version 6.0.6 for 26.04
+
+-   Trivial version bump of the 6.0.4 EasyConfigs for 26.03.

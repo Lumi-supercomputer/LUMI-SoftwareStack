@@ -63,3 +63,11 @@
 
         -   Also set `'LD_LIBRARY_PATH=$PWD:$LD_LIBRARY_PATH'` in the `pre_build_opts` so that 
             that `tclsh` command also finds its shared library.
+
+-   Started using `short_description` for better `whatis` information in the module.
+
+
+### Version 9.1.0 for LUMI/26.04
+
+-   Mostly a straightforward port of the 9.0.4 EasyConfig for 26.03.
+

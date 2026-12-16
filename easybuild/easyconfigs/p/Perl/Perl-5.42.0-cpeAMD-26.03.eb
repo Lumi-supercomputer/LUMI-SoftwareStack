@@ -7,9 +7,7 @@ version =       local_Perl_version
 
 homepage = 'http://www.perl.org/'
 
-whatis = [
-    "Description: PERL 5 interpreter (Practical Extraction and Report Language)"
-]
+short_description = 'PERL 5 interpreter (Practical Extraction and Report Language).'
 
 description = """
 PERL 5, Larry Wall's Practical Extraction and Report Language.

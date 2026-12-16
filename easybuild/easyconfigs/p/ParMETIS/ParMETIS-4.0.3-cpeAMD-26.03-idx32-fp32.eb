@@ -11,9 +11,7 @@ version_suffix =f'-idx{local_idxtypewidth}-fp{local_realtypewidth}'
 
 homepage = 'https://karypis.github.io/glaros/software/metis/overview.html#parmetis---parallel-graph-partitioning-and-fill-reducing-matrix-ordering'
 
-whatis = [
-    'Description: ParMETIS - Parallel Graph Partitioning and Fill-reducing Matrix Ordering'
-]
+short_description = 'ParMETIS - Parallel Graph Partitioning and Fill-reducing Matrix Ordering.'
 
 description = f"""
 ParMETIS is an MPI-based parallel library that implements a variety of algorithms

@@ -73,3 +73,8 @@
 
 -   cpeAMD version explicitly deleted as it does not compile as we still have issues
     with GLib with Meson.
+
+-   Started using `short_description` for better `whatis` information in the module.
+
+-   Tried 15.2.0 for 26.04 but that did not pass the internal test step, 
+    with an issue with libstdc++.

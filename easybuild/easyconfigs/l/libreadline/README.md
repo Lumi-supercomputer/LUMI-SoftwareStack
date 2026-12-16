@@ -44,3 +44,17 @@
     8.2.
 
 -   Switched to the new EasyConfig parameters in 25.09.
+
+
+### 8.3.3 for LUMI/25.09 and later
+
+-   A trivial port of the EasyConfig for 8.2.13 in 25.03.
+
+-   Switched to the new EasyConfig parameters in 25.09.
+
+-   Started using `short_description` in 26.03 for better `whatis` information in the module.
+
+
+### 8.3.6 for LUMI/26.04
+
+-   A trivial port of the EasyConfig for 8.3.3 in 26.03.

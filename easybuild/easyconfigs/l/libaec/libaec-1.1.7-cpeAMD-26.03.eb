@@ -10,9 +10,7 @@ version = local_libaec_version
 
 homepage = 'https://github.com/Deutsches-Klimarechenzentrum/libaec'
 
-whatis = [
-    'Description: libaec - Adaptive Entropy Coding Library (lossless compression)'
-]
+short_description = 'libaec - Adaptive Entropy Coding Library (lossless compression) and a replacement for Szip'
 
 description = """
 Libaec, the Adaptive Entropy Coding library,  provides fast lossless compression

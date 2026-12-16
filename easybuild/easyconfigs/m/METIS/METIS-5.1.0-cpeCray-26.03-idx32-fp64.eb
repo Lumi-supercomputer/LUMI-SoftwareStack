@@ -12,9 +12,7 @@ versionsuffix =f'-idx{local_idxtypewidth}-fp{local_realtypewidth}'
 
 homepage = 'https://karypis.github.io/glaros/software/metis/overview.html'
 
-whatis = [
-    'Description: METIS - Serial Graph Partitioning and Fill-reducing Matrix Ordering'
-]
+short_description = 'METIS - Serial Graph Partitioning and Fill-reducing Matrix Ordering.'
 
 description = f"""
 METIS is a set of serial programs for partitioning graphs, partitioning finite

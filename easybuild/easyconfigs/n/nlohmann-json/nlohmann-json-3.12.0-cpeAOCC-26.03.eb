@@ -10,7 +10,7 @@ version = local_nlohmannjson_version
 
 homepage = "https://json.nlohmann.me/"
 
-whatis = ['Description: nlohmann-json is JSON library for modern C++']
+short_description = 'nlohmann-json is JSON library for modern C++'
 
 description = """
 nlohmann-json is JSON library for modern C++ by Niels Lohmann. The design goals

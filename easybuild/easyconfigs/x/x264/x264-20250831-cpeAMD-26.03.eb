@@ -8,17 +8,14 @@ version = local_x264_version
 
 homepage = 'http://www.videolan.org/developers/x264.html'
 
-whatis = [
-    "Description: x264 is a free library and application for H.264/MPEG-4 AVC encoding, made by the VideoLAN organization",
-    "This module provides both the command line tool and static and shared libraries"
-]
+short_description = 'x264 is a free library and application for H.264/MPEG-4 AVC encoding, made by the VideoLAN organization.'
 
 description = """
 x264 is a free software library and application for encoding video streams
 into the H.264/MPEG-4 AVC compression format, and is released under the
 terms of the GNU GPL. It is developed by the VideoLAN organization.
 
-This module provides the encodign tool x264 and static and shared libraries.
+This module provides the encoding tool x264 and static and shared libraries.
 """
 
 examples = """

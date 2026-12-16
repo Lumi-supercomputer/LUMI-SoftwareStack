@@ -7,9 +7,7 @@ version = local_libogg_version
 
 homepage = 'https://xiph.org/off/'
 
-whatis = [
-    "Description: Library to work with the Ogg container format",
-]
+short_description = 'Library to work with the Ogg container format.'
 
 description = """
 Ogg is a multimedia container format, and the native file and stream format

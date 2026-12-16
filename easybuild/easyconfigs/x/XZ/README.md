@@ -42,7 +42,15 @@
 -   Switched to the new EasyConfig parameters in 25.09.
 
 
-### Version 5.8.3 fro LUMI/26.03
+### Version 5.8.3 for LUMI/26.03
 
 -   Trivial version bump of the EasyConfig for 5.8.1 in LUMI/25.09, but switched to the https protocol.
 
+-   Started using `short_description` for better `whatis` information in the module.
+
+
+### Version 5.8.4 for LUMI/26.04
+
+-   Almost trivial version bump of the EasyConfig for 5.8.3 in LUMI/26.03.
+
+-   Downloads now come from GitHub.

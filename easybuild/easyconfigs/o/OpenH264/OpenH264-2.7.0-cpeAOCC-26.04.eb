@@ -1,0 +1,48 @@
+easyblock = 'MesonNinja'
+
+local_OpenH264_version =     '2.7.0'         # https://github.com/cisco/openh264/releases
+
+name =    'OpenH264'
+version = local_OpenH264_version
+
+homepage = 'https://www.openh264.org/'
+
+short_description = 'OpenH264 is a codec library which supports H.264 encoding and decoding.'
+
+description = """
+OpenH264 is a codec library which supports H.264 encoding and decoding. It is
+suitable for use in real time applications such as WebRTC.
+"""
+
+toolchain = {'name': 'cpeAOCC', 'version': '26.04'}
+
+source_urls = ['https://github.com/cisco/openh264/archive/refs/tags/']
+sources =     [V_VERSION_TAR_GZ]
+checksums =   ['5178775c8b440073e70920e97d195efff721c0e56d0a78cc82c919e95d54924d']
+
+build_deps = [
+    ('buildtools', '%(toolchain_version)s', '', True),                     # For NASM and ninja
+    ('buildtools-python', '%(toolchain_version)s', '-systemPython', True), # For Meson
+]
+
+# Doesn't need MPI, ROCm or BLAS, and module unload never fails so this is safe.
+pre_configure_opts = 'module unload cray-libsci cray-mpich rocm xpmem && '
+pre_build_opts = pre_configure_opts
+
+configure_opts = '-Ddefault_library=both'
+
+post_install_cmds = [
+    'mkdir -p %(installdir)s/share/licenses/%(name)s',
+    'cd ../%(namelower)s-%(version)s && cp LICENSE README.md RELEASES SECURITY.md %(installdir)s/share/licenses/%(name)s',   
+]
+
+sanity_check_paths = {
+    'files': ['lib/libopenh264.a', f'lib/libopenh264.{SHLIB_EXT}'],
+    'dirs':  ['include/wels'],
+}
+
+sanity_check_commands = [
+    'pkg-config --libs openh264'
+]
+
+env_mod_category = 'lib'

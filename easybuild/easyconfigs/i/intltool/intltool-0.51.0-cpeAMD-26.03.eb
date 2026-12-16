@@ -9,9 +9,7 @@ version = local_intltool_version
 
 homepage = 'http://freedesktop.org/wiki/Software/intltool/'
 
-whatis = [
-    'Description: intltool is a set of tools to centralize translation of many different file formats using GNU gettext-compatible PO files',
-]
+short_description = 'intltool is a set of tools to centralize translation of many different file formats using GNU gettext-compatible PO files.'
 
 description = """
 intltool is a set of tools to centralize translation of

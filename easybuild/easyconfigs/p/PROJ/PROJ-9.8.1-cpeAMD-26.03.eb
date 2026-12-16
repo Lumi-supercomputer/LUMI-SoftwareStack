@@ -15,9 +15,7 @@ version = local_PROJ_version
 
 homepage = 'https://proj.org'
 
-whatis = [
-    'Description: PROJ is a generic coordinate transformation software that transforms geospatial coordinates from one coordinate reference system (CRS) to another.'
-]
+short_description = 'PROJ is a generic coordinate transformation software that transforms geospatial coordinates from one coordinate reference system (CRS) to another.'
 
 description = """
 PROJ is a generic coordinate transformation software that transforms geospatial

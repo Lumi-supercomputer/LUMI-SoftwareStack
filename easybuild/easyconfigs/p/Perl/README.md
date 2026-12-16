@@ -120,3 +120,10 @@
 ### Version 5.42.0 for LUMI/26.03
 
 -   Straightforward port of the EasyConfig for 5.40.2 in 25.09.
+
+-   Started using `short_description` for better `whatis` information in the module.
+
+
+### Version 5.44.0 for LUMI/26.04
+
+-   Straightforward port of the EasyConfig for 5.42.0 in 26.03.

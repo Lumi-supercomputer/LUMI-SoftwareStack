@@ -1,7 +1,7 @@
 # Szip
 
 Szip is unmaintained software and for almost all uses, libaec is the perfect 
-replacement. Szip may disappear from the LUMI software stack over time.
+replacement. Szip disappeared from the LUMI software stack in 26.04.
 
 -   [Szip home page](https://support.hdfgroup.org/doc_resource/SZIP/)
 

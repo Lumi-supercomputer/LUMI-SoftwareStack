@@ -19,10 +19,7 @@ version = local_GLib_version
 
 homepage = 'http://www.gtk.org/'
 
-whatis = [
-    'Description: One of the GTK+ base libraries',
-    'The module provides a number of command line utilities and static and shared libraries',
-]
+short_description = 'One of the GTK+ base libraries.'
 
 description = """
 GLib provides the core application building blocks for libraries and

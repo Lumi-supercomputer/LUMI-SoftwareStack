@@ -10,9 +10,7 @@ version = local_libdeflate_version
 
 homepage = 'https://github.com/ebiggers/libdeflate'
 
-whatis = [
-    'Description: libdeflate is a heavily optimized library for DEFLATE/zlib/gzip compression and decompression.'
-]
+short_description = 'libdeflate is a heavily optimized library for DEFLATE/zlib/gzip compression and decompression.'
 
 description = """
 libdeflate is a library for fast, whole-buffer DEFLATE-based compression and

@@ -12,9 +12,7 @@ version = local_zstd_version
 
 homepage = 'https://facebook.github.io/zstd'
 
-whatis = [
-    "Descriptions: zstd provides Zstandard, a real-time compression algorithm providing high compression ratios.",
-]
+short_description = 'zstd provides Zstandard, a real-time compression algorithm providing high compression ratios.'
 
 description = """
 Zstandard is a real-time compression algorithm, providing high compression

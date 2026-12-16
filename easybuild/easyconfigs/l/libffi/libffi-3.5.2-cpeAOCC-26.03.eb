@@ -7,10 +7,7 @@ version = local_libffi_version
 
 homepage = 'http://sourceware.org/libffi/'
 
-whatis = [
-    'Description: Foreing Function Interface, portable, high level programming interface to various calling conventions, allowing a programmer to call any function specified by a call interface description at run-time.'
-    'This module provides both static and shared libraries.'
-]
+short_description = 'Foreing Function Interface, portable, high level programming interface to various calling conventions, allowing a programmer to call any function specified by a call interface description at run-time.'
 
 description = """
 FFI stands for Foreign Function Interface. A foreign function interface is the
@@ -23,6 +20,8 @@ between the two languages.
 The library provides a portable, high level programming interface to various
 calling conventions. This allows a programmer to call any function specified by
 a call interface description at run-time.
+
+This module provides both static and shared libraries.
 """
 
 doc_urls = [

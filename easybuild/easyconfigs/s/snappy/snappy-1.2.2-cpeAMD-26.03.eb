@@ -10,9 +10,7 @@ version = local_snappy_version
 
 homepage = 'https://github.com/google/snappy'
 
-whatis = [
-    'Description: Snappy is a compression/decompression library aiming for very high speeds and reasonable compression'
-]
+short_description = 'Snappy is a compression/decompression library aiming for very high speeds and reasonable compression.'
 
 description = """
 Snappy is a compression/decompression library. It does not aim

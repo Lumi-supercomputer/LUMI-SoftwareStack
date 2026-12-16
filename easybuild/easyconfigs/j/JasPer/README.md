@@ -62,3 +62,5 @@
 
 -   However, we added support for the HEIC image format which pulled in a lot of
     additional dependencies, moving this package to the back of the build chain.
+
+-   Started using `short_description` for better `whatis` information in the module.

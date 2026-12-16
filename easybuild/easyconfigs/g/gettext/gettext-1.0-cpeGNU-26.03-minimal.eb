@@ -10,10 +10,7 @@ version_suffix = '-minimal'
 
 homepage = 'http://www.gnu.org/software/gettext/'
 
-whatis = [
-    'Description: A support library for multilingual programs',
-    'This module contains a number of command line tools and static and shared libraries',
-]
+short_description = 'This module contains a number of command line tools and static and shared libraries'
 
 description = """
 Usually, programs are written and documented in English, and use English at

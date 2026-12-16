@@ -7,9 +7,7 @@ version = local_jbigkit_version
 
 homepage = 'https://www.cl.cam.ac.uk/~mgk25/jbigkit/'
 
-whatis = [
-    'Description: BIG-KIT is a software implementation of the JBIG1 data compression standard (ITU-T T.82)'
-]
+short_description = 'BIG-KIT is a software implementation of the JBIG1 data compression standard (ITU-T T.82).'
 
 description = """
 JBIG-KIT is a software implementation of the JBIG1 data

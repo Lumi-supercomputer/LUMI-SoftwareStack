@@ -32,3 +32,5 @@
 
 -   Then based on the output of the configure step, added several other dependencies that are easy
     to build or were already available to add additional supported formats.
+
+-   Started using `short_description` for better `whatis` information in the module.

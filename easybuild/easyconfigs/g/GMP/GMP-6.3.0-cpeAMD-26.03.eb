@@ -8,10 +8,7 @@ version = local_GMP_version
 
 homepage = 'http://gmplib.org/'
 
-whatis = [
-    'Description: GNU Multiprecision Arithmetic Library',
-    'This module provides static and shared libraries',
-]
+short_description = 'GNU Multiprecision Arithmetic Library as static and shared libraries.'
 
 description = """
 GMP is a free library for arbitrary precision arithmetic, operating on signed

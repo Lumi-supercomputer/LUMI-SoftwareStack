@@ -81,4 +81,6 @@
 
 -   Made the configure options nicer in 26.03.
 
+-   Started using `short_description` in 26.03 for better `whatis` information in the module.
+
 

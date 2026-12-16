@@ -32,11 +32,8 @@ version = local_libtiff_version
 
 homepage = 'http://simplesystems.org/libtiff/'
 
-whatis = [
-    'Description: Tools and library for reading and writing TIFF data files',
-    'This package provides a number of command line tools and static and share libraries',
-    'Keywords: TIFF, PPM, PGM, PBM, PDF, PostScript',
-]
+short_description = 'Tools and library for reading and writing TIFF data files'
+# Keywords: TIFF, PPM, PGM, PBM, PDF, PostScript
 
 description = """
 This software provides support for the Tag Image File Format (TIFF), a widely

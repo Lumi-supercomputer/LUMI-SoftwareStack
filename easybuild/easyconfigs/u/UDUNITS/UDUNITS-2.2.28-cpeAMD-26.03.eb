@@ -20,10 +20,7 @@ version = local_UDUNITS_version
 
 homepage = 'http://www.unidata.ucar.edu/software/udunits/'
 
-whatis = [
-    "Description: UDUNITS is a toolset to work with various unit systems",
-    "This module provides both static and shared libraries, and a command line utility",
-]
+short_description = 'UDUNITS is a toolset to work with various unit systems.'
 
 description = """
 UDUNITS supports conversioOThe UDUNITS package supports units of physical

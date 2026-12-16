@@ -19,11 +19,8 @@ version = local_FFmpeg_version
 
 homepage = 'https://www.ffmpeg.org/'
 
-whatis = [
-    'Description: A complete, cross-platform solution to record, convert and stream audio and video'
-]
+short_description = 'A complete, cross-platform solution to record, convert and stream audio and video.'
 
-description = "A complete, cross-platform solution to record, convert and stream audio and video."
 description = """
 FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
 mux, demux, stream, filter and play pretty much anything that humans and

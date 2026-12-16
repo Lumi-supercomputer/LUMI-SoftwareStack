@@ -13,9 +13,7 @@ version = local_SCOTCH7_version
 
 homepage = 'https://www.labri.fr/perso/pelegrin/scotch/'
 
-whatis = [
-    'Description: Scotch is a software package for graph and mesh/hypergraph partitioning, graph clustering, and sparse matrix ordering'
-]
+short_description = 'Scotch is a software package for graph and mesh/hypergraph partitioning, graph clustering, and sparse matrix ordering.'
 
 description = """
 Scotch is a software package and libraries for sequential and parallel graph

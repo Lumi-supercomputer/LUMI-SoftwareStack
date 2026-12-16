@@ -11,9 +11,7 @@ version = local_gdbm_version
 
 homepage = 'http://puszcza.gnu.org.ua/software/gdbm/'
 
-whatis = [
-    'Description: GNU dbm is a library of database functions that use extensible hashing and works similar to the standard UNIX dbm functions.',
-]
+short_description = 'GNU dbm is a library of database functions that use extensible hashing and works similar to the standard UNIX dbm functions.'
 
 description = """
 GNU dbm (or GDBM, for short) is a library of database functions that use

@@ -91,3 +91,9 @@
 -   The same tests that already failed with the clang-based compilers
     now also fail with the GNU compilers.
 
+-   Started using `short_description` for better `whatis` information in the module.
+
+
+### Version 3.2.1 for 26.04
+
+-   Trivial port of the 3.2.0 EasyConfig for 26.03.

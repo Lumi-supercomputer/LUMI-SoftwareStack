@@ -12,9 +12,7 @@ version = local_OpenJPEG_version
 
 homepage = 'https://www.openjpeg.org/'
 
-whatis = [
-    'Description: OpenJPEG is an open-source JPEG 2000 codec'
-]
+short_description = 'OpenJPEG is an open-source JPEG 2000 codec.'
 
 description = """
 OpenJPEG is an open-source JPEG 2000 codec written in

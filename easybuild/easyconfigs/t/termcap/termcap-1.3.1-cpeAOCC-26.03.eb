@@ -8,9 +8,7 @@ version = local_termcap_version
 
 homepage = 'https://www.gnu.org/software/termutils/manual/termcap-1.3/termcap.html'
 
-whatis = [
-    'Description: GNU termcap libreary for those systems where it is missing from the system install'
-]
+short_description = 'GNU termcap library for those systems where it is missing from the system install.'
 
 description = """
 Termcap is a library and data base that enables programs to use display

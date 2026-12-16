@@ -10,10 +10,7 @@ version = local_fontconfig_version
 
 homepage = 'http://www.freedesktop.org/software/fontconfig'
 
-whatis = [
-    'Description: A library for system-wide font configuration',
-    'The module contains a number of command line tools and a shared library',
-]
+short_description = 'A library for system-wide font configuration.'
 
 description = """
 Fontconfig is a library designed to provide system-wide font configuration,

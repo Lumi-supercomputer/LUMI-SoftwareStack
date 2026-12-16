@@ -54,3 +54,10 @@
 -   Trivial port of the 1.24 EasyConfig for 25.03.
 
 -   Switched to the new EasyConfig parameters in 25.09.
+
+-   Started using `short_description` in 26.03 for better `whatis` information in the module.
+
+
+### Version 1.26 from LUMI/26.04 on
+
+-   Mostly a trivial port of the 1.25 EasyConfig for 26.03.

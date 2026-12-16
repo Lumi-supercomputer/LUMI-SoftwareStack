@@ -53,3 +53,11 @@ use of Szip wherever possible and from 26.03 onwards we are fully making the swi
 -   Needed to correct the copying of some files to the licenses area as the directory name
     of the unpacked sources has changed and as one of the files is no longer there.
 
+-   Started using `short_description` for better `whatis` information in the module.
+
+
+### Version 1.1.8 for 26.04
+
+-   Trivial port of the EasyConfig for 1.1.7 in 26.03.
+
+

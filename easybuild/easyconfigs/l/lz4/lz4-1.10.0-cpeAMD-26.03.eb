@@ -8,9 +8,7 @@ version = local_lz4_version
 
 homepage = 'https://lz4.github.io/lz4/'
 
-whatis = [
-    "Description: LZ4 is lossless compression algorithm, providing compression speed at 400 MB/s per core"
-]
+short_description = 'LZ4 is lossless compression algorithm, providing compression speed at 400 MB/s per core.'
 
 description = """
 LZ4 is lossless compression algorithm, providing compression speed at 400 MB/s per core.

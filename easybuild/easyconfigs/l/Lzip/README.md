@@ -31,3 +31,5 @@ There is no support for Lzip in EasyBuild
 ### Version 1.26 from 26.03 on
 
 -   The EasyConfig is a trivial port of the 1.25 one for 25.09.
+
+-   Started using `short_description` for better `whatis` information in the module.

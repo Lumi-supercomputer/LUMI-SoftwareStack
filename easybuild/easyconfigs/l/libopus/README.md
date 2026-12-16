@@ -37,3 +37,5 @@
 ### Version 1.6.1 from 26.03 on
 
 -   Trivial version bump of the 1.5.2 EasyConfig for 1.5.2
+
+-   Started using `short_description` for better `whatis` information in the module.

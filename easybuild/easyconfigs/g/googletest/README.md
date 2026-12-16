@@ -33,3 +33,11 @@
 
 -   Switched to the new EasyConfig parameters in 25.09.
 
+-   Started using `short_description` in 26.04 for better `whatis` information in the module.
+
+
+### Version 1.18.0 for CPE 26.04
+
+-   Direct port of the 1.17.0 EasyConfig for 26.03.
+
+

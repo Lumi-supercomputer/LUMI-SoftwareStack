@@ -46,7 +46,7 @@
   * From CPE 23.12 on, switching to installing in lib instead of lib64 for more uniformity.
  
  
-### Version 1.21.6 for CPE 25.03 and 25.09
+### Version 1.21.6 for CPE 25.03, 25.09 and 26.03
 
 -   Trivial version update of 1.21.5 for 24.03
 
@@ -57,3 +57,10 @@
 
 -   Did an additional check on what cmake does. Blosc does use LZ4, zlib and ZSTD through
     internal sources in this build.
+
+-   Started using `short_description` in 26.03for better `whatis` information in the module.
+
+
+### Version 1.21.7 for CPE 26.04
+
+-   Trivial version update of 1.21.6 for 26.03.

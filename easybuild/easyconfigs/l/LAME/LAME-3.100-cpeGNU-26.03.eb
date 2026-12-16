@@ -16,10 +16,7 @@ version = local_LAME_version
 
 homepage = 'http://lame.sourceforge.net/'
 
-whatis = [
-    "Description: LAME is a high quality MPEG Audio Layer III (mp3) encoder",
-    "This module provides the lame command line tool and static and shared libraries",
-]
+short_description = 'LAME is a high quality MPEG Audio Layer III (mp3) encoder.'
 
 description = """
 LAME is a high quality MPEG Audio Layer III (MP3) encoder licensed under the

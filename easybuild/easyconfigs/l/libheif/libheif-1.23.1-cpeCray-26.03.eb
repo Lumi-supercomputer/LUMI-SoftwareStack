@@ -20,9 +20,7 @@ version = local_libheif_version
 
 homepage = 'https://github.com/strukturag/libheif'
 
-whatis = [
-    'Description: Libheif is an HEIF and AVIF file format decoder and encoder'
-]
+short_description = 'Libheif is an HEIF and AVIF file format decoder and encoder.'
 
 description = """
 Libheif is an ISO/IEC 23008-12 HEIF and AVIF (AV1 Image File Format) file format

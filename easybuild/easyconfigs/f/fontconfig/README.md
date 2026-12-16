@@ -52,3 +52,9 @@
 ### Version 2.18.1 from 26.03 on
 
 -   Trivial version bump of the 2.17.0 EasyConfig for 25.09.
+
+-   Started using `short_description` for better `whatis` information in the module.
+
+-   Stuck to 2.18.1 for 26.04 also, as none of the newer 2.18 versions compiled.
+    The issue may have been due to the old standard Python version on LUMI as the
+    error came from a Python script.

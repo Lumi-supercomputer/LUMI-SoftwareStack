@@ -49,3 +49,10 @@
     compatible with the command on LUMI.
 
 -   Switched to the new EasyConfig parameters in 25.09.
+
+-   Started using `short_description` in 26.03 for better `whatis` information in the module.
+
+
+### Version 3.9 for 26.04
+
+-   Mostly a trivial port of the EasyConfig for 3.3 in 26.03.

@@ -78,9 +78,11 @@
 -   Switched to the new EasyConfig parameters in 25.09.
 
 
-### Version 4.7.2 for LUMI/26.03
+### Version 4.7.2 for LUMI/26.03 and LUMI/26.04
 
 -   Trivial version bump of the EasyConfig for 4.7.1 in 25.09.
 
 -   But added jbigkit as a dependency to align with the EasyBuilders configuration for
     LibTIFF.
+
+-   Started using `short_description` for better `whatis` information in the module.

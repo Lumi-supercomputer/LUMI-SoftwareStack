@@ -33,3 +33,5 @@
 
 -   It turns out that the version is reported as major.minor without patchlevel,
     so the sanity checks needed changes.
+
+-   Started using `short_description` for better `whatis` information in the module.
