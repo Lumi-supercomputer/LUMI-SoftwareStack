@@ -93,20 +93,9 @@ cluster).
 -   But we did switch to the new set of EasyConfig parameters to prepare for EasyBuild 6.
 
 
-### Git 2.54.0 for 26.03
+### Git 2.55.1 for 26. and 26.04
 
--   Straightforward update of the EasyConfig for 2.53.0.
-
--   Version 2.55.0 had just come out, but this version causes issues as it now requires Rust by default.
-
-    -   The `configure` script does not have a way to turn off Rust, ot it should be undocumented.
-
-    -   The Meson configuration path is said to have an option to disable the use of Rust, but as this
-        also requires a substantial rework of the EasyBuild recipe, it was not done.
-
-
-### Git 2.55.1 for 26.04
-
--   Mostly a trivial version bump of 2.54.0, but needed to enforce a non-rust build.
+-   Mostly a trivial version bump of 2.53.0, but needed to enforce a non-rust build as a rust build
+    is now the default.
 
 -   Now use `short_description`.

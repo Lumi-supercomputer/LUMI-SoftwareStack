@@ -64,13 +64,8 @@
 -   Switched to the new EasyConfig parameters in 25.09.
 
 
-### Version 2.8.2 from CPE 26.03 on
+### Version 2.11.0 from CPE 26.03 on
 
 -   Trivial version pump of the EasyConfig for 2.7.3 in 25.09
 
 -   Started using `short_description` for better `whatis` information in the module.
-
-
-### Version 2.11.0 from CPE 26.04 on
-
--   Trivial version pump of the EasyConfig for 2.8.2 in 26/.03

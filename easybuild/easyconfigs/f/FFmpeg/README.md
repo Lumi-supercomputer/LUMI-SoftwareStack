@@ -77,17 +77,13 @@ in EasyBuild.
 -   Switched to the new EasyConfig parameters in 25.09.
 
 
-### Version 8.1.1 for 26.03
+### Version 9.1 for 26.03 and 26.04
 
 -   The EasyConfig is a straightforward port of the 7.1.3 EasyConfig for 26.03.
 
 -   libpostproc is no longer available (confirmed by the EasyConfig in the EasyBuilders
     repository).
 
+-   We did add some extra packages that we had in the software stack already anyway.
+
 -   Started using `short_description` for better `whatis` information in the module.
-
-
-### Version 9.1 for 26.03
-
--   The EasyConfig is a direct port of the 8.1.1 EasyConfig for 26.03, but with some
-    extra packages added to it that we had in the software stack anyway.

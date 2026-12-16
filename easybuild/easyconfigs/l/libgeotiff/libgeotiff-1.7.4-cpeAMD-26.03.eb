@@ -2,10 +2,10 @@ easyblock = 'ConfigureMake'
 
 local_libgeotiff_version =   '1.7.4'         # https://github.com/OSGeo/libgeotiff/releases
 
-local_cURL_version =         '8.21.0'        # https://curl.haxx.se/download/ - Newer than 2026.1?
+local_cURL_version =         '8.23.0'        # https://curl.haxx.se/download/ - Newer than 2026.1?
 local_PROJ_version =         '9.8.1'         # https://proj.org/download.html
-local_SQLite_version =       '3.53.3'        # https://www.sqlite.org/
-local_libjpegturbo_version = '3.2.0'         # https://github.com/libjpeg-turbo/libjpeg-turbo/releases
+local_SQLite_version =       '3.54.1'        # https://www.sqlite.org/
+local_libjpegturbo_version = '3.2.1'         # https://github.com/libjpeg-turbo/libjpeg-turbo/releases
 local_libtiff_version =      '4.7.2'         # https://download.osgeo.org/libtiff/
 local_zlib_version =         '2.3.3'         # https://github.com/zlib-ng/zlib-ng/releases
 

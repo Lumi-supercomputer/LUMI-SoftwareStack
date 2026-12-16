@@ -72,24 +72,18 @@ Links for quick checking for version updates:
     a newer version of some setup tools in Cray Python (likely setuptools).
 
 
-### 26.03
+### 26.03 and 26.04
+
+-   The modules for 26.03 and 26.04 are the same, but two modules so that we can still
+    refer to them as `%(toolchain_version)s`.
 
 -   Port of 25.09 with some version updates, but for the Cray Python version:
 
-    -   Meson 1.11.1 is not available as a source distribution so we stuck to 1.10.0 rather than
-        switching to an installation from wheel (though as this is a pure Python package, it 
-        should not be too hard to do should the need arise)
-
-    -   Scons: Could install 4.10.1, which did not work during early testing still using Cray
+    -   Scons: Could install 4.11.1, which did not work during early testing still using Cray
         Python 3.11.7.
 
     -   With Cray Python 3.12, installing StrEnum did not work but it looks like we may not need
         that package anymore?
-
-
-### 26.04
-
--   Port of 26.03 with some rather trivial version bumps.
 
 -   But switched to EB6-compatible parameters. We also switched to the use of `short_description`
     and adding a `whatis` line with the `Contains:` in `env_mod_lua_footer` to have an as consistent

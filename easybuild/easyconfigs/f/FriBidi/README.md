@@ -32,9 +32,16 @@
 -   Started using `short_description` in 26.04 for better `whatis` information in the module.
 
 
-### Verson 1.0.16 from LUMI/25.03 on
+### Version 1.0.16 from LUMI/25.03 on
 
 -   Trivial update of the EasyConfig of 1.0.13 for LUMI/24.03 and 24.11.
 
 -   Switched to the new EasyConfig parameters in 25.09.
+
+
+### Version 1.0.18 from LUMI/26.03 on
+
+-   Trivial update of the EasyConfig for 1.0.16 for 25.09.
+
+-   Started using `short_description` for better `whatis` information in the module.
 

@@ -3,8 +3,8 @@
 # in that case.
 easyblock = 'CMakeMake'
 
-local_libheif_version =      '1.23.1'        # https://github.com/strukturag/libheif/releases
-local_libjpegturbo_version = '3.2.0'         # https://github.com/libjpeg-turbo/libjpeg-turbo/releases
+local_libheif_version =      '1.23.7'        # https://github.com/strukturag/libheif/releases
+local_libjpegturbo_version = '3.2.1'         # https://github.com/libjpeg-turbo/libjpeg-turbo/releases
 
 local_JasPer_version =       '4.2.9'         # https://github.com/jasper-software/jasper/releases
 
