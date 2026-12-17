@@ -1,0 +1,3 @@
+easyconfigs:
+  - rocm-6.3.4.eb
+  - amd-6.3.4.eb

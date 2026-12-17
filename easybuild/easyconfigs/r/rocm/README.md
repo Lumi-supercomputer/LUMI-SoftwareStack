@@ -67,6 +67,17 @@ Early Access Platform can compile their code from the login node.
     -   [ROCm 6.4.4 documentation (6.4.3 as this is the closest available)](https://rocm.docs.amd.com/en/docs-6.4.3/)
 
 
+### 6.3.4-extras and 6.3.4
+
+-   As there was already a `rocm/6.3.4` module on LUMI between the January 2026 and January 2027 system updates,
+    a more complete module was provided as `rocm/6.3.4-extras`.
+
+-   After the January 2027 system update, the same module was made available as `rocm/6.3.4` as the
+    original module was removed from LUMI.
+
+-   The EasyConfigs are simply based on the other ones from the 6-series.
+
+
 ### 7.0.3
 
 -   Made specifically for the Cray PE 26.03.
